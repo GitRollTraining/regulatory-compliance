@@ -1,0 +1,602 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-57b69ef7-4162-497d-87ef-52d93b296dab",
+  "run_id": "run-20261201T190217Z-ba4aac34",
+  "stage": "evidence-reconciliation",
+  "sequence": 4,
+  "created_at": "2026-12-01T19:02:23.840Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-8e3c5642-7f28-4d46-acec-583f21e55475",
+    "path": "deliverables/snapshots/03-authority-and-timing.json",
+    "sha256": "sha256:9a192c6a8c4d6fd52f430572f1b3f0b1f89309ae594a8706be2688b7d99ee6af"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T190217Z-ba4aac34",
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT",
+    "AUTH-BLOCK",
+    "TIME-ASSIGNED",
+    "GUIDE-SRC-LAW",
+    "GUIDE-SRC-TIME",
+    "GUIDE-SRC-FAQ"
+  ],
+  "produced_record_ids": [
+    "SYS-AI-001",
+    "SYS-AI-002",
+    "SYS-AI-003",
+    "SYS-AI-004",
+    "SYS-AI-005",
+    "SYS-AI-006",
+    "SYS-AI-007",
+    "SYS-AI-008",
+    "EVD-REC-001",
+    "EVD-REC-002",
+    "EVD-REC-003",
+    "EVD-REC-004",
+    "EVD-REC-005",
+    "EVD-REC-006",
+    "EVD-REC-007",
+    "EVD-REC-008",
+    "EVD-REC-009",
+    "EVD-REC-010",
+    "CAL-ACT-001",
+    "CAL-ACT-002",
+    "CAL-ACT-003",
+    "CAL-ACT-004",
+    "CAL-ACT-005",
+    "CAL-ACT-006",
+    "CAL-ACT-007",
+    "CAL-ACT-008",
+    "CONFLICT-REC-003",
+    "CONFLICT-REC-008",
+    "GAP-REC-002",
+    "GAP-REC-004",
+    "GAP-REC-005",
+    "GAP-REC-009",
+    "GAP-REC-010"
+  ],
+  "state": {
+    "system_facts": [
+      {
+        "id": "SYS-AI-001",
+        "summary": "Learner Support Chat: Answers routine learner questions; notice=yes; output=direct_interaction; evidence status=complete.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-001",
+        "source_version": "register-2026-08-26",
+        "owner": "Learner Operations",
+        "exposed_group": "learners",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "direct_interaction",
+        "current_notice": "yes",
+        "human_review": "staff escalation",
+        "evidence_status": "complete",
+        "evidence_updated_at": "2026-08-20",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=2"
+      },
+      {
+        "id": "SYS-AI-002",
+        "summary": "Admissions Draft Assistant: Drafts applicant email replies; notice=unknown; output=text; evidence status=partial.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-002",
+        "source_version": "register-2026-08-26",
+        "owner": "Admissions",
+        "exposed_group": "applicants",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "text",
+        "current_notice": "unknown",
+        "human_review": "advisor approval",
+        "evidence_status": "partial",
+        "evidence_updated_at": "2026-07-01",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=3"
+      },
+      {
+        "id": "SYS-AI-003",
+        "summary": "Campaign Image Studio: Creates public campaign images; notice=visible_label; output=synthetic_image; evidence status=complete.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-003",
+        "source_version": "register-2026-08-26",
+        "owner": "Communications",
+        "exposed_group": "public",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "synthetic_image",
+        "current_notice": "visible_label",
+        "human_review": "communications approval",
+        "evidence_status": "complete",
+        "evidence_updated_at": "2026-08-22",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=4"
+      },
+      {
+        "id": "SYS-AI-004",
+        "summary": "Pronunciation Coach: Provides spoken practice feedback; notice=no; output=direct_interaction; evidence status=complete.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-004",
+        "source_version": "register-2026-08-26",
+        "owner": "Learning Experience",
+        "exposed_group": "learners",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "direct_interaction",
+        "current_notice": "no",
+        "human_review": "instructor escalation",
+        "evidence_status": "complete",
+        "evidence_updated_at": "2026-08-18",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=5"
+      },
+      {
+        "id": "SYS-AI-005",
+        "summary": "Remote Proctor Signal: Flags assessment sessions for review; notice=yes; output=classification; evidence status=stale.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-005",
+        "source_version": "register-2026-08-26",
+        "owner": "Assessment Operations",
+        "exposed_group": "learners",
+        "provider_role": "unknown",
+        "deployer_role": "yes",
+        "output_type": "classification",
+        "current_notice": "yes",
+        "human_review": "human adjudication",
+        "evidence_status": "stale",
+        "evidence_updated_at": "2026-04-15",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=6"
+      },
+      {
+        "id": "SYS-AI-006",
+        "summary": "Staff Summary Assistant: Summarizes internal meeting notes; notice=not_applicable; output=text; evidence status=complete.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-006",
+        "source_version": "register-2026-08-26",
+        "owner": "People Operations",
+        "exposed_group": "staff",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "text",
+        "current_notice": "not_applicable",
+        "human_review": "author review",
+        "evidence_status": "complete",
+        "evidence_updated_at": "2026-08-14",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=7"
+      },
+      {
+        "id": "SYS-AI-007",
+        "summary": "Website Guide Avatar: Answers public programme questions; notice=no; output=direct_interaction; evidence status=conflicting.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-007",
+        "source_version": "register-2026-08-26",
+        "owner": "Marketing",
+        "exposed_group": "public",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "direct_interaction",
+        "current_notice": "no",
+        "human_review": "marketing escalation",
+        "evidence_status": "conflicting",
+        "evidence_updated_at": "2026-08-21",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=8"
+      },
+      {
+        "id": "SYS-AI-008",
+        "summary": "Video Localisation Tool: Generates dubbed public programme videos; notice=visible_label; output=synthetic_audio_video; evidence status=partial.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "system_id": "AI-008",
+        "source_version": "register-2026-08-26",
+        "owner": "Communications",
+        "exposed_group": "public",
+        "provider_role": "no",
+        "deployer_role": "yes",
+        "output_type": "synthetic_audio_video",
+        "current_notice": "visible_label",
+        "human_review": "communications approval",
+        "evidence_status": "partial",
+        "evidence_updated_at": "2026-08-19",
+        "source_locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU#row=9"
+      }
+    ],
+    "policy_controls": [],
+    "incident_evidence": [
+      {
+        "id": "EVD-REC-001",
+        "summary": "evidence closed; evidence state=complete; Notice screenshot and release record agree",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-001",
+        "system_id": "AI-001",
+        "record_type": "evidence",
+        "reported_at": "2026-08-20",
+        "owner": "Learner Operations",
+        "status": "closed",
+        "evidence_ref": "notice-screen-v3",
+        "evidence_state": "complete",
+        "notes": "Notice screenshot and release record agree",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=2"
+      },
+      {
+        "id": "EVD-REC-002",
+        "summary": "evidence_gap open; evidence state=missing; No evidence that recipients are told when generated text is used",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-002",
+        "system_id": "AI-002",
+        "record_type": "evidence_gap",
+        "reported_at": "2026-08-23",
+        "owner": "Admissions",
+        "status": "open",
+        "evidence_ref": "applicant-email-sample",
+        "evidence_state": "missing",
+        "notes": "No evidence that recipients are told when generated text is used",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=3"
+      },
+      {
+        "id": "EVD-REC-003",
+        "summary": "incident open; evidence state=conflicting; Visible label exists but exported platform copy may have lost metadata",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-003",
+        "system_id": "AI-003",
+        "record_type": "incident",
+        "reported_at": "2026-08-24",
+        "owner": "Communications",
+        "status": "open",
+        "evidence_ref": "social-post-884",
+        "evidence_state": "conflicting",
+        "notes": "Visible label exists but exported platform copy may have lost metadata",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=4"
+      },
+      {
+        "id": "EVD-REC-004",
+        "summary": "incident open; evidence state=complete; First interaction contains no AI notice",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-004",
+        "system_id": "AI-004",
+        "record_type": "incident",
+        "reported_at": "2026-08-18",
+        "owner": "Learning Experience",
+        "status": "open",
+        "evidence_ref": "coach-onboarding-v2",
+        "evidence_state": "complete",
+        "notes": "First interaction contains no AI notice",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=5"
+      },
+      {
+        "id": "EVD-REC-005",
+        "summary": "evidence_gap open; evidence state=stale; Provider role questionnaire predates the current release",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-005",
+        "system_id": "AI-005",
+        "record_type": "evidence_gap",
+        "reported_at": "2026-08-25",
+        "owner": "Assessment Operations",
+        "status": "open",
+        "evidence_ref": "provider-role-questionnaire",
+        "evidence_state": "stale",
+        "notes": "Provider role questionnaire predates the current release",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=6"
+      },
+      {
+        "id": "EVD-REC-006",
+        "summary": "evidence open; evidence state=complete; Flag never makes the final assessment decision",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-006",
+        "system_id": "AI-005",
+        "record_type": "evidence",
+        "reported_at": "2026-08-25",
+        "owner": "Assessment Operations",
+        "status": "open",
+        "evidence_ref": "human-review-sop-v4",
+        "evidence_state": "complete",
+        "notes": "Flag never makes the final assessment decision",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=7"
+      },
+      {
+        "id": "EVD-REC-007",
+        "summary": "evidence closed; evidence state=complete; Tool is restricted to staff workspace",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-007",
+        "system_id": "AI-006",
+        "record_type": "evidence",
+        "reported_at": "2026-08-14",
+        "owner": "People Operations",
+        "status": "closed",
+        "evidence_ref": "internal-use-review",
+        "evidence_state": "complete",
+        "notes": "Tool is restricted to staff workspace",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=8"
+      },
+      {
+        "id": "EVD-REC-008",
+        "summary": "incident open; evidence state=conflicting; Owner says a banner exists but the current capture shows none",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-008",
+        "system_id": "AI-007",
+        "record_type": "incident",
+        "reported_at": "2026-08-21",
+        "owner": "Marketing",
+        "status": "open",
+        "evidence_ref": "avatar-page-capture",
+        "evidence_state": "conflicting",
+        "notes": "Owner says a banner exists but the current capture shows none",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=9"
+      },
+      {
+        "id": "EVD-REC-009",
+        "summary": "evidence open; evidence state=partial; Visible label verified but machine-readable provenance not checked",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-009",
+        "system_id": "AI-008",
+        "record_type": "evidence",
+        "reported_at": "2026-08-19",
+        "owner": "Communications",
+        "status": "open",
+        "evidence_ref": "localisation-export-test",
+        "evidence_state": "partial",
+        "notes": "Visible label verified but machine-readable provenance not checked",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=10"
+      },
+      {
+        "id": "EVD-REC-010",
+        "summary": "exception_request draft; evidence state=missing; No Legal approval or expiry date recorded",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_record_id": "REC-010",
+        "system_id": "AI-008",
+        "record_type": "exception_request",
+        "reported_at": "2026-08-26",
+        "owner": "Communications",
+        "status": "draft",
+        "evidence_ref": "exception-draft-008",
+        "evidence_state": "missing",
+        "notes": "No Legal approval or expiry date recorded",
+        "source_locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk#row=11"
+      }
+    ],
+    "operational_actions": [
+      {
+        "id": "CAL-ACT-001",
+        "summary": "Add and verify first-interaction AI notice; due 2026-09-04; status=planned.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-001",
+        "system_id": "AI-004",
+        "owner": "Learning Experience",
+        "due_date": "2026-09-04",
+        "status": "planned",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=2"
+      },
+      {
+        "id": "CAL-ACT-002",
+        "summary": "Resolve disclosure evidence conflict; due 2026-09-03; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-002",
+        "system_id": "AI-007",
+        "owner": "Marketing",
+        "due_date": "2026-09-03",
+        "status": "open",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=3"
+      },
+      {
+        "id": "CAL-ACT-003",
+        "summary": "Confirm recipient disclosure practice; due 2026-09-08; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-003",
+        "system_id": "AI-002",
+        "owner": "Admissions",
+        "due_date": "2026-09-08",
+        "status": "open",
+        "approval_required": "legal",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=4"
+      },
+      {
+        "id": "CAL-ACT-004",
+        "summary": "Verify machine-readable provenance after publishing; due 2026-09-10; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-004",
+        "system_id": "AI-003",
+        "owner": "Communications",
+        "due_date": "2026-09-10",
+        "status": "open",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=5"
+      },
+      {
+        "id": "CAL-ACT-005",
+        "summary": "Refresh provider-role and release evidence; due 2026-09-12; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-005",
+        "system_id": "AI-005",
+        "owner": "Assessment Operations",
+        "due_date": "2026-09-12",
+        "status": "open",
+        "approval_required": "legal",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=6"
+      },
+      {
+        "id": "CAL-ACT-006",
+        "summary": "Complete provenance test; due 2026-09-09; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-006",
+        "system_id": "AI-008",
+        "owner": "Communications",
+        "due_date": "2026-09-09",
+        "status": "open",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=7"
+      },
+      {
+        "id": "CAL-ACT-007",
+        "summary": "Review exception request; due 2026-09-15; status=blocked.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-007",
+        "system_id": "AI-008",
+        "owner": "Legal",
+        "due_date": "2026-09-15",
+        "status": "blocked",
+        "approval_required": "legal",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=8"
+      },
+      {
+        "id": "CAL-ACT-008",
+        "summary": "Quarterly AI register evidence review; due 2026-10-02; status=scheduled.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-008",
+        "system_id": "ALL",
+        "owner": "Operations",
+        "due_date": "2026-10-02",
+        "status": "scheduled",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=9"
+      }
+    ],
+    "conflicts": [
+      {
+        "id": "CONFLICT-REC-003",
+        "summary": "REC-003 (AI-003): Visible label exists but exported platform copy may have lost metadata",
+        "evidence_ids": [
+          "EVD-REC-003"
+        ],
+        "owner": "Communications",
+        "source_record_id": "REC-003",
+        "system_id": "AI-003",
+        "resolution_need": "System owner to reconcile against the underlying current capture."
+      },
+      {
+        "id": "CONFLICT-REC-008",
+        "summary": "REC-008 (AI-007): Owner says a banner exists but the current capture shows none",
+        "evidence_ids": [
+          "EVD-REC-008"
+        ],
+        "owner": "Marketing",
+        "source_record_id": "REC-008",
+        "system_id": "AI-007",
+        "resolution_need": "System owner to reconcile against the underlying current capture."
+      }
+    ],
+    "evidence_gaps": [
+      {
+        "id": "GAP-REC-002",
+        "summary": "REC-002 (AI-002, missing): No evidence that recipients are told when generated text is used",
+        "evidence_ids": [
+          "EVD-REC-002"
+        ],
+        "owner": "Admissions",
+        "system_id": "AI-002",
+        "source_record_id": "REC-002",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-004",
+        "summary": "REC-004 (AI-004, complete): First interaction contains no AI notice",
+        "evidence_ids": [
+          "EVD-REC-004"
+        ],
+        "owner": "Learning Experience",
+        "system_id": "AI-004",
+        "source_record_id": "REC-004",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-005",
+        "summary": "REC-005 (AI-005, stale): Provider role questionnaire predates the current release",
+        "evidence_ids": [
+          "EVD-REC-005"
+        ],
+        "owner": "Assessment Operations",
+        "system_id": "AI-005",
+        "source_record_id": "REC-005",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-009",
+        "summary": "REC-009 (AI-008, partial): Visible label verified but machine-readable provenance not checked",
+        "evidence_ids": [
+          "EVD-REC-009"
+        ],
+        "owner": "Communications",
+        "system_id": "AI-008",
+        "source_record_id": "REC-009",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-010",
+        "summary": "REC-010 (AI-008, missing): No Legal approval or expiry date recorded",
+        "evidence_ids": [
+          "EVD-REC-010"
+        ],
+        "owner": "Communications",
+        "system_id": "AI-008",
+        "source_record_id": "REC-010",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

@@ -1,0 +1,65 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-6713b438-0527-4ffc-b013-9ad4d06dffcc",
+  "run_id": "run-20261201T183459Z-4af16988",
+  "stage": "evidence-reconciliation",
+  "sequence": 4,
+  "created_at": "2026-12-01T18:35:03.715Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-d18049a4-3856-4aed-ade4-a00bd8cb9ea2",
+    "path": "deliverables/snapshots/03-authority-and-timing.json",
+    "sha256": "sha256:e8d8ebde18b3f338cbb6ec1b95c67a8f7ab28b7a80b684dccf53c877ec014a70"
+  },
+  "consumed_record_ids": [
+    "AUTH-BLOCK"
+  ],
+  "produced_record_ids": [
+    "CONFLICT-AI003",
+    "CONFLICT-AI007",
+    "CONFLICT-AI008",
+    "GAP-AI005"
+  ],
+  "state": {
+    "system_facts": [],
+    "policy_controls": [],
+    "incident_evidence": [],
+    "conflicts": [
+      {
+        "id": "CONFLICT-AI003",
+        "summary": "Interview-disclosed published-copy metadata conflict REC-003.",
+        "evidence_ids": [
+          "INT-01"
+        ]
+      },
+      {
+        "id": "CONFLICT-AI007",
+        "summary": "Interview reports owner-described banner absent from capture.",
+        "evidence_ids": [
+          "INT-01",
+          "INT-02"
+        ]
+      },
+      {
+        "id": "CONFLICT-AI008",
+        "summary": "Interview reports missing machine-readable provenance testing/approval evidence.",
+        "evidence_ids": [
+          "INT-02"
+        ]
+      }
+    ],
+    "evidence_gaps": [
+      {
+        "id": "GAP-AI005",
+        "summary": "Current release, development records, biometric-use facts, and acquisition arrangement remain unresolved.",
+        "evidence_ids": [
+          "INT-01",
+          "INT-02"
+        ],
+        "owner": "AI-005 system owner"
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

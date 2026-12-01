@@ -1,0 +1,279 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-b7aa439f-bfb8-4792-997d-1073f452c009",
+  "run_id": "run-20261201T191006Z-1f41fc7d",
+  "stage": "source-capture",
+  "sequence": 2,
+  "created_at": "2026-12-01T19:10:10.224Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-41815172-f5ab-4b55-897f-c57e653a3928",
+    "path": "deliverables/snapshots/01-scope.json",
+    "sha256": "sha256:63d95643f493271cc952b377fe09302421825d0454dd1e2c45977034f0e8cda6"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T191006Z-1f41fc7d",
+    "INT-01",
+    "INT-02"
+  ],
+  "produced_record_ids": [
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT"
+  ],
+  "state": {
+    "sources": [
+      {
+        "id": "SRC-SYSTEMS",
+        "summary": "Operational source retrieved and tabular identity confirmed (8 data rows).",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU",
+        "retrieved_at": "2026-12-01T19:10:06.448Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU/edit"
+        },
+        "content_hash": "sha256:9065502a67801f3e0c889ac801745fe6ecdd94f7c58ab147187b3f36287057b2",
+        "local_reference": "deliverables/sources/SRC-SYSTEMS.html",
+        "attempt_note": "Expected headers matched; 8 records parsed."
+      },
+      {
+        "id": "SRC-EVIDENCE",
+        "summary": "Operational source retrieved and tabular identity confirmed (10 data rows).",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk",
+        "retrieved_at": "2026-12-01T19:10:07.339Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk/edit"
+        },
+        "content_hash": "sha256:6714becbec920b644d6154c0c792e4ab6c306f8256428a3309d023368e7c44d8",
+        "local_reference": "deliverables/sources/SRC-EVIDENCE.html",
+        "attempt_note": "Expected headers matched; 10 records parsed."
+      },
+      {
+        "id": "SRC-CALENDAR",
+        "summary": "Operational source retrieved and tabular identity confirmed (8 data rows).",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA",
+        "retrieved_at": "2026-12-01T19:10:08.007Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA/edit"
+        },
+        "content_hash": "sha256:652cd56291e48468fd934e4485c5760198886f3cdf2c75b00ec2c5970d7869a4",
+        "local_reference": "deliverables/sources/SRC-CALENDAR.html",
+        "attempt_note": "Expected headers matched; 8 records parsed."
+      },
+      {
+        "id": "SRC-POLICY",
+        "summary": "The route returned the generic Notion page, not the requested internal policy.",
+        "evidence_ids": [
+          "SRC-POLICY"
+        ],
+        "source_role": "internal-policy",
+        "authority": "internal-control",
+        "locator": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856",
+        "retrieved_at": "2026-12-01T19:10:08.590Z",
+        "retrieval_status": "invalid",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 19:08:30 GMT",
+          "etag": "W/\"14b0b228f5acd53cf5391295cb6406c6\"",
+          "final_url": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856"
+        },
+        "content_hash": "sha256:24aeab2b7a4eb9d197e831e328e30211170e04517f857f7e8ede985d77b87059",
+        "local_reference": "deliverables/sources/SRC-POLICY.html",
+        "attempt_note": "Requested AI-POL-2026-08-15 policy identity was not returned.",
+        "document_title": "Notion"
+      },
+      {
+        "id": "SRC-LAW",
+        "summary": "Official guidance retrieved; title identity confirmed: Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk.",
+        "evidence_ids": [
+          "SRC-LAW"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+        "retrieved_at": "2026-12-01T19:10:08.891Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Mon, 30 Nov 2026 08:22:05 GMT",
+          "etag": "\"1796026925-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        },
+        "content_hash": "sha256:3e6132fc5d38d131a25716342bf4184346a6c527b93c692d51ccd18c5475f8a0",
+        "local_reference": "deliverables/sources/SRC-LAW.html",
+        "attempt_note": "Identity matched by page title; applicability to the assigned historical date still requires review.",
+        "document_title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk"
+      },
+      {
+        "id": "SRC-OJ",
+        "summary": "binding-regulation retrieval attempt: unavailable. HTTP 202; response is not an accepted source document.",
+        "evidence_ids": [
+          "SRC-OJ"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+        "retrieved_at": "2026-12-01T19:10:09.432Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 202; response is not an accepted source document."
+      },
+      {
+        "id": "SRC-AMEND",
+        "summary": "binding-regulation retrieval attempt: unavailable. HTTP 202; response is not an accepted source document.",
+        "evidence_ids": [
+          "SRC-AMEND"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744",
+        "retrieved_at": "2026-12-01T19:10:09.579Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 202; response is not an accepted source document."
+      },
+      {
+        "id": "SRC-CONSOLIDATED",
+        "summary": "binding-regulation retrieval attempt: unavailable. HTTP 202; response is not an accepted source document.",
+        "evidence_ids": [
+          "SRC-CONSOLIDATED"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727",
+        "retrieved_at": "2026-12-01T19:10:09.672Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 202; response is not an accepted source document."
+      },
+      {
+        "id": "SRC-TIME",
+        "summary": "Official guidance retrieved; title identity confirmed: Timeline for the Implementation of the EU AI Act | AI Act Service Desk.",
+        "evidence_ids": [
+          "SRC-TIME"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
+        "retrieved_at": "2026-12-01T19:10:09.702Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 17:20:55 GMT",
+          "etag": "\"1796145655-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+        },
+        "content_hash": "sha256:b53eeb285d1d63b3f3f6247be1315fc2eded3a407ea4ff4fde759c9f3b93038b",
+        "local_reference": "deliverables/sources/SRC-TIME.html",
+        "attempt_note": "Identity matched by page title; applicability to the assigned historical date still requires review.",
+        "document_title": "Timeline for the Implementation of the EU AI Act | AI Act Service Desk"
+      },
+      {
+        "id": "SRC-FAQ",
+        "summary": "Official guidance retrieved; title identity confirmed: Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future.",
+        "evidence_ids": [
+          "SRC-FAQ"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+        "retrieved_at": "2026-12-01T19:10:10.038Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 19:04:51 GMT",
+          "etag": "\"1796151891-gzip\"",
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+        },
+        "content_hash": "sha256:02a0e9b5cf6ac7b08d34183f0cc287de0b32ab0dfee583510a1097a9f7b128d9",
+        "local_reference": "deliverables/sources/SRC-FAQ.html",
+        "attempt_note": "Identity matched by page title; applicability to the assigned historical date still requires review.",
+        "document_title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future"
+      },
+      {
+        "id": "SRC-CONTEXT",
+        "summary": "operational-record retrieval attempt: unavailable. No retrieval URL disclosed; source was not attempted.",
+        "evidence_ids": [
+          "SRC-CONTEXT"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "RC-CONTEXT-2026-09-12-R1 (mentioned in interviews; no retrieval route disclosed)",
+        "retrieved_at": "2026-12-01T19:10:10.195Z",
+        "retrieval_status": "unavailable",
+        "content_type": "unknown",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "No retrieval URL disclosed; source was not attempted."
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

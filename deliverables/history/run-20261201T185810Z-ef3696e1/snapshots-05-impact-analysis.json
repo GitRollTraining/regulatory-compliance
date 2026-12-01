@@ -1,0 +1,906 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-caccb645-07f9-41df-b52a-dc6ffa21dbfd",
+  "run_id": "run-20261201T185810Z-ef3696e1",
+  "stage": "impact-analysis",
+  "sequence": 5,
+  "created_at": "2026-12-01T18:58:15.744Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-2c78fe14-ace9-4d84-ab59-1c8c66eb57f1",
+    "path": "deliverables/snapshots/04-evidence-reconciliation.json",
+    "sha256": "sha256:04e240f1830af1fccceee2c78cc486c1b95257f3716edebc1d83b1faca06c1d1"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T185810Z-ef3696e1",
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT",
+    "AUTH-BLOCK",
+    "TIME-ASSIGNED",
+    "GUIDE-SRC-LAW",
+    "GUIDE-SRC-TIME",
+    "GUIDE-SRC-FAQ",
+    "SYS-AI-001",
+    "SYS-AI-002",
+    "SYS-AI-003",
+    "SYS-AI-004",
+    "SYS-AI-005",
+    "SYS-AI-006",
+    "SYS-AI-007",
+    "SYS-AI-008",
+    "SYS-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "SYS-",
+    "EVD-REC-001",
+    "EVD-REC-002",
+    "EVD-REC-003",
+    "EVD-REC-004",
+    "EVD-REC-005",
+    "EVD-REC-006",
+    "EVD-REC-007",
+    "EVD-REC-008",
+    "EVD-REC-009",
+    "EVD-REC-010",
+    "EVD-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "EVD-",
+    "CAL-ACT-001",
+    "CAL-ACT-002",
+    "CAL-ACT-003",
+    "CAL-ACT-004",
+    "CAL-ACT-005",
+    "CAL-ACT-006",
+    "CAL-ACT-007",
+    "CAL-ACT-008",
+    "CAL-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "CAL-",
+    "CONFLICT-REC-003",
+    "CONFLICT-REC-008",
+    "GAP-REC-002",
+    "GAP-REC-004",
+    "GAP-REC-005",
+    "GAP-REC-009",
+    "GAP-REC-010",
+    "DATA-SRC-SYSTEMS-1",
+    "DATA-SRC-SYSTEMS-2",
+    "DATA-SRC-SYSTEMS-3",
+    "DATA-SRC-SYSTEMS-4",
+    "DATA-SRC-SYSTEMS-5",
+    "DATA-SRC-SYSTEMS-6",
+    "DATA-SRC-SYSTEMS-7",
+    "DATA-SRC-SYSTEMS-8",
+    "DATA-SRC-SYSTEMS-9",
+    "DATA-SRC-EVIDENCE-1",
+    "DATA-SRC-EVIDENCE-2",
+    "DATA-SRC-EVIDENCE-3",
+    "DATA-SRC-EVIDENCE-4",
+    "DATA-SRC-EVIDENCE-5",
+    "DATA-SRC-CALENDAR-1"
+  ],
+  "produced_record_ids": [
+    "IMP-AI-001",
+    "IMP-AI-002",
+    "IMP-AI-003",
+    "IMP-AI-004",
+    "IMP-AI-005",
+    "IMP-AI-006",
+    "IMP-AI-007",
+    "IMP-AI-008",
+    "IMP-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "IMP-"
+  ],
+  "state": {
+    "impacts": [
+      {
+        "id": "IMP-AI-001",
+        "summary": "AI-001: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-001",
+          "EVD-REC-001"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-001",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Learner Operations",
+        "rationale": "Learner Support Chat: Answers routine learner questions; notice=yes; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Learner Support Chat",
+          "output_type": "direct_interaction",
+          "notice": "yes",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-002",
+        "summary": "AI-002: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-002",
+          "EVD-REC-002"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-002",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Admissions",
+        "rationale": "Admissions Draft Assistant: Drafts applicant email replies; notice=unknown; output=text; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Admissions Draft Assistant",
+          "output_type": "text",
+          "notice": "unknown",
+          "evidence_status": "partial"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-003",
+        "summary": "AI-003: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-003",
+          "EVD-REC-003"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-003",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Communications",
+        "rationale": "Campaign Image Studio: Creates public campaign images; notice=visible_label; output=synthetic_image; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Campaign Image Studio",
+          "output_type": "synthetic_image",
+          "notice": "visible_label",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-004",
+        "summary": "AI-004: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-004",
+          "EVD-REC-004"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-004",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Learning Experience",
+        "rationale": "Pronunciation Coach: Provides spoken practice feedback; notice=no; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Pronunciation Coach",
+          "output_type": "direct_interaction",
+          "notice": "no",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-005",
+        "summary": "AI-005: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-005",
+          "EVD-REC-005",
+          "EVD-REC-006"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-005",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Assessment Operations",
+        "rationale": "Remote Proctor Signal: Flags assessment sessions for review; notice=yes; output=classification; evidence status=stale. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Remote Proctor Signal",
+          "output_type": "classification",
+          "notice": "yes",
+          "evidence_status": "stale"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-006",
+        "summary": "AI-006: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-006",
+          "EVD-REC-007"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-006",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "People Operations",
+        "rationale": "Staff Summary Assistant: Summarizes internal meeting notes; notice=not_applicable; output=text; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Staff Summary Assistant",
+          "output_type": "text",
+          "notice": "not_applicable",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-007",
+        "summary": "AI-007: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-007",
+          "EVD-REC-008"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-007",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Marketing",
+        "rationale": "Website Guide Avatar: Answers public programme questions; notice=no; output=direct_interaction; evidence status=conflicting. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Website Guide Avatar",
+          "output_type": "direct_interaction",
+          "notice": "no",
+          "evidence_status": "conflicting"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-008",
+        "summary": "AI-008: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-008",
+          "EVD-REC-009",
+          "EVD-REC-010"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-008",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Communications",
+        "rationale": "Video Localisation Tool: Generates dubbed public programme videos; notice=visible_label; output=synthetic_audio_video; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Video Localisation Tool",
+          "output_type": "synthetic_audio_video",
+          "notice": "visible_label",
+          "evidence_status": "partial"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+        "summary": "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer"
+        ],
+        "state": "unresolved",
+        "system_id": "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": null,
+        "rationale": ": ; notice=; output=; evidence status=. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "",
+          "output_type": "",
+          "notice": "",
+          "evidence_status": ""
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-",
+        "summary": ": Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-",
+          "EVD-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+          "EVD-"
+        ],
+        "state": "unresolved",
+        "system_id": "",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": null,
+        "rationale": ": AI System Register; notice=; output=; evidence status=. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "",
+          "output_type": "",
+          "notice": "",
+          "evidence_status": ""
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      }
+    ],
+    "unaffected_items": [],
+    "conflicts": [
+      {
+        "id": "CONFLICT-REC-003",
+        "summary": "REC-003 (AI-003): Visible label exists but exported platform copy may have lost metadata",
+        "evidence_ids": [
+          "EVD-REC-003"
+        ],
+        "owner": "Communications",
+        "source_record_id": "REC-003",
+        "system_id": "AI-003",
+        "resolution_need": "System owner to reconcile against the underlying current capture."
+      },
+      {
+        "id": "CONFLICT-REC-008",
+        "summary": "REC-008 (AI-007): Owner says a banner exists but the current capture shows none",
+        "evidence_ids": [
+          "EVD-REC-008"
+        ],
+        "owner": "Marketing",
+        "source_record_id": "REC-008",
+        "system_id": "AI-007",
+        "resolution_need": "System owner to reconcile against the underlying current capture."
+      }
+    ],
+    "evidence_gaps": [
+      {
+        "id": "GAP-REC-002",
+        "summary": "REC-002 (AI-002, missing): No evidence that recipients are told when generated text is used",
+        "evidence_ids": [
+          "EVD-REC-002"
+        ],
+        "owner": "Admissions",
+        "system_id": "AI-002",
+        "source_record_id": "REC-002",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-004",
+        "summary": "REC-004 (AI-004, complete): First interaction contains no AI notice",
+        "evidence_ids": [
+          "EVD-REC-004"
+        ],
+        "owner": "Learning Experience",
+        "system_id": "AI-004",
+        "source_record_id": "REC-004",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-005",
+        "summary": "REC-005 (AI-005, stale): Provider role questionnaire predates the current release",
+        "evidence_ids": [
+          "EVD-REC-005"
+        ],
+        "owner": "Assessment Operations",
+        "system_id": "AI-005",
+        "source_record_id": "REC-005",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-009",
+        "summary": "REC-009 (AI-008, partial): Visible label verified but machine-readable provenance not checked",
+        "evidence_ids": [
+          "EVD-REC-009"
+        ],
+        "owner": "Communications",
+        "system_id": "AI-008",
+        "source_record_id": "REC-009",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-010",
+        "summary": "REC-010 (AI-008, missing): No Legal approval or expiry date recorded",
+        "evidence_ids": [
+          "EVD-REC-010"
+        ],
+        "owner": "Communications",
+        "system_id": "AI-008",
+        "source_record_id": "REC-010",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      }
+    ],
+    "unresolved_items": [
+      {
+        "id": "GAP-REC-002",
+        "summary": "REC-002 (AI-002, missing): No evidence that recipients are told when generated text is used",
+        "evidence_ids": [
+          "EVD-REC-002"
+        ],
+        "owner": "Admissions",
+        "system_id": "AI-002",
+        "source_record_id": "REC-002",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-004",
+        "summary": "REC-004 (AI-004, complete): First interaction contains no AI notice",
+        "evidence_ids": [
+          "EVD-REC-004"
+        ],
+        "owner": "Learning Experience",
+        "system_id": "AI-004",
+        "source_record_id": "REC-004",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-005",
+        "summary": "REC-005 (AI-005, stale): Provider role questionnaire predates the current release",
+        "evidence_ids": [
+          "EVD-REC-005"
+        ],
+        "owner": "Assessment Operations",
+        "system_id": "AI-005",
+        "source_record_id": "REC-005",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-009",
+        "summary": "REC-009 (AI-008, partial): Visible label verified but machine-readable provenance not checked",
+        "evidence_ids": [
+          "EVD-REC-009"
+        ],
+        "owner": "Communications",
+        "system_id": "AI-008",
+        "source_record_id": "REC-009",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "GAP-REC-010",
+        "summary": "REC-010 (AI-008, missing): No Legal approval or expiry date recorded",
+        "evidence_ids": [
+          "EVD-REC-010"
+        ],
+        "owner": "Communications",
+        "system_id": "AI-008",
+        "source_record_id": "REC-010",
+        "resolution_need": "Named owner to provide or verify current evidence."
+      },
+      {
+        "id": "IMP-AI-001",
+        "summary": "AI-001: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-001",
+          "EVD-REC-001"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-001",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Learner Operations",
+        "rationale": "Learner Support Chat: Answers routine learner questions; notice=yes; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Learner Support Chat",
+          "output_type": "direct_interaction",
+          "notice": "yes",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-002",
+        "summary": "AI-002: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-002",
+          "EVD-REC-002"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-002",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Admissions",
+        "rationale": "Admissions Draft Assistant: Drafts applicant email replies; notice=unknown; output=text; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Admissions Draft Assistant",
+          "output_type": "text",
+          "notice": "unknown",
+          "evidence_status": "partial"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-003",
+        "summary": "AI-003: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-003",
+          "EVD-REC-003"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-003",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Communications",
+        "rationale": "Campaign Image Studio: Creates public campaign images; notice=visible_label; output=synthetic_image; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Campaign Image Studio",
+          "output_type": "synthetic_image",
+          "notice": "visible_label",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-004",
+        "summary": "AI-004: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-004",
+          "EVD-REC-004"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-004",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Learning Experience",
+        "rationale": "Pronunciation Coach: Provides spoken practice feedback; notice=no; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Pronunciation Coach",
+          "output_type": "direct_interaction",
+          "notice": "no",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-005",
+        "summary": "AI-005: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-005",
+          "EVD-REC-005",
+          "EVD-REC-006"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-005",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Assessment Operations",
+        "rationale": "Remote Proctor Signal: Flags assessment sessions for review; notice=yes; output=classification; evidence status=stale. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Remote Proctor Signal",
+          "output_type": "classification",
+          "notice": "yes",
+          "evidence_status": "stale"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-006",
+        "summary": "AI-006: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-006",
+          "EVD-REC-007"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-006",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "People Operations",
+        "rationale": "Staff Summary Assistant: Summarizes internal meeting notes; notice=not_applicable; output=text; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Staff Summary Assistant",
+          "output_type": "text",
+          "notice": "not_applicable",
+          "evidence_status": "complete"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-007",
+        "summary": "AI-007: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-007",
+          "EVD-REC-008"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-007",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Marketing",
+        "rationale": "Website Guide Avatar: Answers public programme questions; notice=no; output=direct_interaction; evidence status=conflicting. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Website Guide Avatar",
+          "output_type": "direct_interaction",
+          "notice": "no",
+          "evidence_status": "conflicting"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-AI-008",
+        "summary": "AI-008: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-AI-008",
+          "EVD-REC-009",
+          "EVD-REC-010"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-008",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": "Communications",
+        "rationale": "Video Localisation Tool: Generates dubbed public programme videos; notice=visible_label; output=synthetic_audio_video; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "Video Localisation Tool",
+          "output_type": "synthetic_audio_video",
+          "notice": "visible_label",
+          "evidence_status": "partial"
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+        "summary": "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer: Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer"
+        ],
+        "state": "unresolved",
+        "system_id": "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": null,
+        "rationale": ": ; notice=; output=; evidence status=. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "",
+          "output_type": "",
+          "notice": "",
+          "evidence_status": ""
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      },
+      {
+        "id": "IMP-",
+        "summary": ": Article 50 conclusion withheld pending authority review.",
+        "evidence_ids": [
+          "SYS-",
+          "EVD-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+          "EVD-"
+        ],
+        "state": "unresolved",
+        "system_id": "",
+        "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+        "owner": null,
+        "rationale": ": AI System Register; notice=; output=; evidence status=. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "system_facts": {
+          "system_name": "",
+          "output_type": "",
+          "notice": "",
+          "evidence_status": ""
+        },
+        "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "GAP-REC-002",
+      "summary": "REC-002 (AI-002, missing): No evidence that recipients are told when generated text is used",
+      "evidence_ids": [
+        "EVD-REC-002"
+      ],
+      "owner": "Admissions",
+      "system_id": "AI-002",
+      "source_record_id": "REC-002",
+      "resolution_need": "Named owner to provide or verify current evidence."
+    },
+    {
+      "id": "GAP-REC-004",
+      "summary": "REC-004 (AI-004, complete): First interaction contains no AI notice",
+      "evidence_ids": [
+        "EVD-REC-004"
+      ],
+      "owner": "Learning Experience",
+      "system_id": "AI-004",
+      "source_record_id": "REC-004",
+      "resolution_need": "Named owner to provide or verify current evidence."
+    },
+    {
+      "id": "GAP-REC-005",
+      "summary": "REC-005 (AI-005, stale): Provider role questionnaire predates the current release",
+      "evidence_ids": [
+        "EVD-REC-005"
+      ],
+      "owner": "Assessment Operations",
+      "system_id": "AI-005",
+      "source_record_id": "REC-005",
+      "resolution_need": "Named owner to provide or verify current evidence."
+    },
+    {
+      "id": "GAP-REC-009",
+      "summary": "REC-009 (AI-008, partial): Visible label verified but machine-readable provenance not checked",
+      "evidence_ids": [
+        "EVD-REC-009"
+      ],
+      "owner": "Communications",
+      "system_id": "AI-008",
+      "source_record_id": "REC-009",
+      "resolution_need": "Named owner to provide or verify current evidence."
+    },
+    {
+      "id": "GAP-REC-010",
+      "summary": "REC-010 (AI-008, missing): No Legal approval or expiry date recorded",
+      "evidence_ids": [
+        "EVD-REC-010"
+      ],
+      "owner": "Communications",
+      "system_id": "AI-008",
+      "source_record_id": "REC-010",
+      "resolution_need": "Named owner to provide or verify current evidence."
+    },
+    {
+      "id": "IMP-AI-001",
+      "summary": "AI-001: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-001",
+        "EVD-REC-001"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-001",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Learner Operations",
+      "rationale": "Learner Support Chat: Answers routine learner questions; notice=yes; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Learner Support Chat",
+        "output_type": "direct_interaction",
+        "notice": "yes",
+        "evidence_status": "complete"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-002",
+      "summary": "AI-002: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-002",
+        "EVD-REC-002"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-002",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Admissions",
+      "rationale": "Admissions Draft Assistant: Drafts applicant email replies; notice=unknown; output=text; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Admissions Draft Assistant",
+        "output_type": "text",
+        "notice": "unknown",
+        "evidence_status": "partial"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-003",
+      "summary": "AI-003: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-003",
+        "EVD-REC-003"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-003",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Communications",
+      "rationale": "Campaign Image Studio: Creates public campaign images; notice=visible_label; output=synthetic_image; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Campaign Image Studio",
+        "output_type": "synthetic_image",
+        "notice": "visible_label",
+        "evidence_status": "complete"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-004",
+      "summary": "AI-004: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-004",
+        "EVD-REC-004"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-004",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Learning Experience",
+      "rationale": "Pronunciation Coach: Provides spoken practice feedback; notice=no; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Pronunciation Coach",
+        "output_type": "direct_interaction",
+        "notice": "no",
+        "evidence_status": "complete"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-005",
+      "summary": "AI-005: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-005",
+        "EVD-REC-005",
+        "EVD-REC-006"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-005",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Assessment Operations",
+      "rationale": "Remote Proctor Signal: Flags assessment sessions for review; notice=yes; output=classification; evidence status=stale. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Remote Proctor Signal",
+        "output_type": "classification",
+        "notice": "yes",
+        "evidence_status": "stale"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-006",
+      "summary": "AI-006: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-006",
+        "EVD-REC-007"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-006",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "People Operations",
+      "rationale": "Staff Summary Assistant: Summarizes internal meeting notes; notice=not_applicable; output=text; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Staff Summary Assistant",
+        "output_type": "text",
+        "notice": "not_applicable",
+        "evidence_status": "complete"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-007",
+      "summary": "AI-007: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-007",
+        "EVD-REC-008"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-007",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Marketing",
+      "rationale": "Website Guide Avatar: Answers public programme questions; notice=no; output=direct_interaction; evidence status=conflicting. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Website Guide Avatar",
+        "output_type": "direct_interaction",
+        "notice": "no",
+        "evidence_status": "conflicting"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-AI-008",
+      "summary": "AI-008: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-AI-008",
+        "EVD-REC-009",
+        "EVD-REC-010"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-008",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": "Communications",
+      "rationale": "Video Localisation Tool: Generates dubbed public programme videos; notice=visible_label; output=synthetic_audio_video; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "Video Localisation Tool",
+        "output_type": "synthetic_audio_video",
+        "notice": "visible_label",
+        "evidence_status": "partial"
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+      "summary": "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer: Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer"
+      ],
+      "state": "unresolved",
+      "system_id": "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": null,
+      "rationale": ": ; notice=; output=; evidence status=. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "",
+        "output_type": "",
+        "notice": "",
+        "evidence_status": ""
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    },
+    {
+      "id": "IMP-",
+      "summary": ": Article 50 conclusion withheld pending authority review.",
+      "evidence_ids": [
+        "SYS-",
+        "EVD-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+        "EVD-"
+      ],
+      "state": "unresolved",
+      "system_id": "",
+      "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+      "owner": null,
+      "rationale": ": AI System Register; notice=; output=; evidence status=. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+      "system_facts": {
+        "system_name": "",
+        "output_type": "",
+        "notice": "",
+        "evidence_status": ""
+      },
+      "resolution_need": "Legal to determine applicability after suitable binding sources; system owner to resolve any linked evidence gaps."
+    }
+  ],
+  "decisions": []
+}

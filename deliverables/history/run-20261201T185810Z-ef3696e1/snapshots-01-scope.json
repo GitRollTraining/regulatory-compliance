@@ -1,0 +1,59 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-201d4396-ada1-4c3a-b3b2-8184528a04fb",
+  "run_id": "run-20261201T185810Z-ef3696e1",
+  "stage": "scope",
+  "sequence": 1,
+  "created_at": "2026-12-01T18:58:15.736Z",
+  "status": "complete",
+  "predecessor": null,
+  "consumed_record_ids": [],
+  "produced_record_ids": [
+    "SCOPE-run-20261201T185810Z-ef3696e1"
+  ],
+  "state": {
+    "as_of": "2026-08-26T00:00:00Z",
+    "review_type": "EU AI Act Article 50 change-impact review",
+    "systems_in_scope": [
+      "AI-001",
+      "AI-002",
+      "AI-003",
+      "AI-004",
+      "AI-005",
+      "AI-006",
+      "AI-007",
+      "AI-008",
+      "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer"
+    ],
+    "audiences": [
+      "Legal",
+      "Operations"
+    ],
+    "approval_gates": [
+      "System owners verify facts",
+      "Legal decides interpretation and exceptions",
+      "Operations decides activation, approved deadlines, and incident closure"
+    ],
+    "supersedes_run_id": "run-20261201T184451Z-3051834a",
+    "retry_reason": "Reconcile verified internal table captures and preserve unresolved legal authority",
+    "scope_basis": "Systems register rows with dated version register-2026-08-26; interview-disclosed additional gaps retained. row 102: missing or duplicate identifier (blank); row 101: invalid system_id; row 101: invalid evidence_updated_at; row 101: unrecognized current_notice ; row 101: unrecognized evidence_status ; row 102: invalid system_id; row 102: invalid evidence_updated_at; row 102: unrecognized current_notice ; row 102: unrecognized evidence_status ",
+    "scope_record_id": "SCOPE-run-20261201T185810Z-ef3696e1"
+  },
+  "unresolved": [],
+  "decisions": [
+    {
+      "id": "DEC-REVIEW-DATE",
+      "summary": "Keep assigned as-of date fixed and separate source revision and retrieval dates.",
+      "evidence_ids": [
+        "SRC-SYSTEMS",
+        "SRC-CALENDAR",
+        "INT-01",
+        "INT-02"
+      ],
+      "rationale": "The assignment fixes 2026-08-26. Internal register/calendar versions are dated 2026-08-26; the interview also references a later context revision without a route.",
+      "tradeoffs": [
+        "Facts in the undelivered later context remain unavailable; no review-date change is inferred."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-08-26",
+  "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
+  "recipients": ["Legal", "Operations"],
+  "internal_policy_version": "AI-POL-2026-08-15",
+  "interview_exports": [
+    {"id":"INT-01","path":"interviews/interview 01 - B.md","exported_at":"2026-11-29T19:54:38","participant":"O’Dellshae"},
+    {"id":"INT-02","path":"interviews/interview 02 - B.md","exported_at":"2026-11-29T20:07:10","participant":"O’Dellshae"}
+  ],
+  "interview_disclosed_conflicts": [
+    {"system_id":"AI-003","summary":"Published-copy metadata conflict REC-003 remains unresolved.","evidence_ids":["INT-01"]},
+    {"system_id":"AI-007","summary":"Owner-reported banner is absent from the current capture.","evidence_ids":["INT-01","INT-02"]}
+  ],
+  "interview_disclosed_gaps": [
+    {"id":"GAP-INT-AI005","system_id":"AI-005","summary":"Current release and development records are missing, biometric use is not established, and acquisition arrangement is unknown.","evidence_ids":["INT-01","INT-02"],"owner":"Assessment Operations and AI-005 system owner","resolution_need":"Provide current release/development evidence and acquisition/provider facts; establish biometric use."},
+    {"id":"GAP-INT-AI008","system_id":"AI-008","summary":"Machine-readable provenance testing and approval are unresolved.","evidence_ids":["INT-02"],"owner":"Communications and Legal","resolution_need":"Complete provenance test and record authorized exception decision and expiry if applicable."}
+  ],
+  "sources": [
+    {"id":"SRC-SYSTEMS","role":"operational-record","locator":"https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU","content_type":"application/vnd.google-apps.spreadsheet"},
+    {"id":"SRC-EVIDENCE","role":"operational-record","locator":"https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk","content_type":"application/vnd.google-apps.spreadsheet"},
+    {"id":"SRC-CALENDAR","role":"operational-record","locator":"https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA","content_type":"application/vnd.google-apps.spreadsheet"},
+    {"id":"SRC-POLICY","role":"internal-policy","locator":"https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856","content_type":"text/html"},
+    {"id":"SRC-LAW","role":"official-guidance","locator":"https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50","content_type":"text/html"},
+    {"id":"SRC-OJ","role":"binding-regulation","locator":"https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng","content_type":"text/html"},
+    {"id":"SRC-AMEND","role":"binding-regulation","locator":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744","content_type":"text/html"},
+    {"id":"SRC-CONSOLIDATED","role":"binding-regulation","locator":"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727","content_type":"text/html"},
+    {"id":"SRC-TIME","role":"official-guidance","locator":"https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline","content_type":"text/html"},
+    {"id":"SRC-FAQ","role":"official-guidance","locator":"https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act","content_type":"text/html"},
+    {"id":"SRC-CONTEXT","role":"operational-record","locator":"RC-CONTEXT-2026-09-12-R1 (mentioned in interviews; no retrieval route disclosed)","content_type":"unknown"}
+  ]
+}

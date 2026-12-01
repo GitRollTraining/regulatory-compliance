@@ -1,0 +1,369 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-84cbf1d9-a822-4758-b390-cbe511d493b6",
+  "run_id": "run-20261201T191006Z-1f41fc7d",
+  "stage": "actions-and-approvals",
+  "sequence": 6,
+  "created_at": "2026-12-01T19:10:10.231Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-badd7fac-37c0-4b44-9ae3-368a3ec84d75",
+    "path": "deliverables/snapshots/05-impact-analysis.json",
+    "sha256": "sha256:7ef55d90324e8d1eb82c15ee59bc09d1a6299b537f248a53f2f9edf277eabf05"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T191006Z-1f41fc7d",
+    "INT-01",
+    "INT-02",
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT",
+    "AUTH-BLOCK",
+    "TIME-ASSIGNED",
+    "GUIDE-SRC-LAW",
+    "GUIDE-SRC-TIME",
+    "GUIDE-SRC-FAQ",
+    "SYS-AI-001",
+    "SYS-AI-002",
+    "SYS-AI-003",
+    "SYS-AI-004",
+    "SYS-AI-005",
+    "SYS-AI-006",
+    "SYS-AI-007",
+    "SYS-AI-008",
+    "EVD-REC-001",
+    "EVD-REC-002",
+    "EVD-REC-003",
+    "EVD-REC-004",
+    "EVD-REC-005",
+    "EVD-REC-006",
+    "EVD-REC-007",
+    "EVD-REC-008",
+    "EVD-REC-009",
+    "EVD-REC-010",
+    "CAL-ACT-001",
+    "CAL-ACT-002",
+    "CAL-ACT-003",
+    "CAL-ACT-004",
+    "CAL-ACT-005",
+    "CAL-ACT-006",
+    "CAL-ACT-007",
+    "CAL-ACT-008",
+    "CONFLICT-REC-003",
+    "CONFLICT-REC-008",
+    "GAP-REC-002",
+    "GAP-REC-004",
+    "GAP-REC-005",
+    "GAP-REC-009",
+    "GAP-REC-010",
+    "GAP-INT-AI005",
+    "GAP-INT-AI008",
+    "IMP-AI-001",
+    "IMP-AI-002",
+    "IMP-AI-003",
+    "IMP-AI-004",
+    "IMP-AI-005",
+    "IMP-AI-006",
+    "IMP-AI-007",
+    "IMP-AI-008"
+  ],
+  "produced_record_ids": [
+    "ACT-001",
+    "ACT-002",
+    "ACT-003",
+    "ACT-004",
+    "ACT-005",
+    "ACT-006",
+    "ACT-007",
+    "ACT-008",
+    "REQ-AI-001",
+    "REQ-AI-002",
+    "REQ-AI-003",
+    "REQ-AI-004",
+    "REQ-AI-005",
+    "REQ-AI-006",
+    "REQ-AI-007",
+    "REQ-AI-008"
+  ],
+  "state": {
+    "proposed_actions": [
+      {
+        "id": "ACT-001",
+        "summary": "Add and verify first-interaction AI notice; due 2026-09-04; status=planned.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-001",
+        "system_id": "AI-004",
+        "owner": "Learning Experience",
+        "due_date": "2026-09-04",
+        "status": "planned",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=2",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-002",
+        "summary": "Resolve disclosure evidence conflict; due 2026-09-03; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-002",
+        "system_id": "AI-007",
+        "owner": "Marketing",
+        "due_date": "2026-09-03",
+        "status": "open",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=3",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-003",
+        "summary": "Confirm recipient disclosure practice; due 2026-09-08; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-003",
+        "system_id": "AI-002",
+        "owner": "Admissions",
+        "due_date": "2026-09-08",
+        "status": "open",
+        "approval_required": "legal",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=4",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-004",
+        "summary": "Verify machine-readable provenance after publishing; due 2026-09-10; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-004",
+        "system_id": "AI-003",
+        "owner": "Communications",
+        "due_date": "2026-09-10",
+        "status": "open",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=5",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-005",
+        "summary": "Refresh provider-role and release evidence; due 2026-09-12; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-005",
+        "system_id": "AI-005",
+        "owner": "Assessment Operations",
+        "due_date": "2026-09-12",
+        "status": "open",
+        "approval_required": "legal",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=6",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-006",
+        "summary": "Complete provenance test; due 2026-09-09; status=open.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-006",
+        "system_id": "AI-008",
+        "owner": "Communications",
+        "due_date": "2026-09-09",
+        "status": "open",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=7",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-007",
+        "summary": "Review exception request; due 2026-09-15; status=blocked.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-007",
+        "system_id": "AI-008",
+        "owner": "Legal",
+        "due_date": "2026-09-15",
+        "status": "blocked",
+        "approval_required": "legal",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=8",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      },
+      {
+        "id": "ACT-008",
+        "summary": "Quarterly AI register evidence review; due 2026-10-02; status=scheduled.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "action_id": "ACT-008",
+        "system_id": "ALL",
+        "owner": "Operations",
+        "due_date": "2026-10-02",
+        "status": "scheduled",
+        "approval_required": "operations",
+        "source_version": "calendar-2026-08-26",
+        "source_locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA#row=9",
+        "approval_status": "pending",
+        "basis": "Existing CALENDAR source row retained as a tentative local draft event; source does not establish approval."
+      }
+    ],
+    "approval_requirements": [
+      {
+        "id": "REQ-AI-001",
+        "summary": "Request factual verification and Legal review for AI-001.",
+        "evidence_ids": [
+          "SYS-AI-001",
+          "EVD-REC-001"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-001",
+        "subject_impact_id": "IMP-AI-001",
+        "reviewer": "System owner and Legal",
+        "question": "Learner Support Chat: Answers routine learner questions; notice=yes; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-002",
+        "summary": "Request factual verification and Legal review for AI-002.",
+        "evidence_ids": [
+          "SYS-AI-002",
+          "EVD-REC-002"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-002",
+        "subject_impact_id": "IMP-AI-002",
+        "reviewer": "System owner and Legal",
+        "question": "Admissions Draft Assistant: Drafts applicant email replies; notice=unknown; output=text; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-003",
+        "summary": "Request factual verification and Legal review for AI-003.",
+        "evidence_ids": [
+          "SYS-AI-003",
+          "EVD-REC-003",
+          "INT-01"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-003",
+        "subject_impact_id": "IMP-AI-003",
+        "reviewer": "System owner and Legal",
+        "question": "Campaign Image Studio: Creates public campaign images; notice=visible_label; output=synthetic_image; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-004",
+        "summary": "Request factual verification and Legal review for AI-004.",
+        "evidence_ids": [
+          "SYS-AI-004",
+          "EVD-REC-004"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-004",
+        "subject_impact_id": "IMP-AI-004",
+        "reviewer": "System owner and Legal",
+        "question": "Pronunciation Coach: Provides spoken practice feedback; notice=no; output=direct_interaction; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-005",
+        "summary": "Request factual verification and Legal review for AI-005.",
+        "evidence_ids": [
+          "SYS-AI-005",
+          "EVD-REC-005",
+          "EVD-REC-006",
+          "INT-01",
+          "INT-02"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-005",
+        "subject_impact_id": "IMP-AI-005",
+        "reviewer": "System owner and Legal",
+        "question": "Remote Proctor Signal: Flags assessment sessions for review; notice=yes; output=classification; evidence status=stale. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-006",
+        "summary": "Request factual verification and Legal review for AI-006.",
+        "evidence_ids": [
+          "SYS-AI-006",
+          "EVD-REC-007"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-006",
+        "subject_impact_id": "IMP-AI-006",
+        "reviewer": "System owner and Legal",
+        "question": "Staff Summary Assistant: Summarizes internal meeting notes; notice=not_applicable; output=text; evidence status=complete. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-007",
+        "summary": "Request factual verification and Legal review for AI-007.",
+        "evidence_ids": [
+          "SYS-AI-007",
+          "EVD-REC-008",
+          "INT-01",
+          "INT-02"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-007",
+        "subject_impact_id": "IMP-AI-007",
+        "reviewer": "System owner and Legal",
+        "question": "Website Guide Avatar: Answers public programme questions; notice=no; output=direct_interaction; evidence status=conflicting. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      },
+      {
+        "id": "REQ-AI-008",
+        "summary": "Request factual verification and Legal review for AI-008.",
+        "evidence_ids": [
+          "SYS-AI-008",
+          "EVD-REC-009",
+          "EVD-REC-010",
+          "INT-02"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-008",
+        "subject_impact_id": "IMP-AI-008",
+        "reviewer": "System owner and Legal",
+        "question": "Video Localisation Tool: Generates dubbed public programme videos; notice=visible_label; output=synthetic_audio_video; evidence status=partial. Formal Article 50 impact remains unresolved because the binding legal texts were unavailable or unsuitable.",
+        "run_id": "run-20261201T191006Z-1f41fc7d",
+        "source_version": "Systems register 2026-08-26; evidence/calendar versions are recorded per source row; binding text unavailable."
+      }
+    ],
+    "escalations": []
+  },
+  "unresolved": [],
+  "decisions": []
+}

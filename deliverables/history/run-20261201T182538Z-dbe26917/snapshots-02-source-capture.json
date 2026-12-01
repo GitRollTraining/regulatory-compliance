@@ -1,0 +1,246 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-e7e063d2-9487-4f77-a710-4f96c229500d",
+  "run_id": "run-20261201T182538Z-dbe26917",
+  "stage": "source-capture",
+  "sequence": 2,
+  "created_at": "2026-12-01T18:25:43.980Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "snap-3c82ffb8-53ee-46a2-9d6d-c6aea025114a",
+    "path": "deliverables/snapshots/01-scope.json",
+    "sha256": "sha256:331fafed3f21ca0e315320332e9bacf1b168e529a4aa712014cfdfbb460dcb70"
+  },
+  "consumed_record_ids": [
+    "STAGE-1-OUTPUT"
+  ],
+  "produced_record_ids": [
+    "STAGE-2-OUTPUT"
+  ],
+  "state": {
+    "sources": [
+      {
+        "id": "SRC-SYSTEMS",
+        "summary": "operational-record retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU",
+        "retrieved_at": "2026-12-01T18:25:38.648Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU/edit"
+        },
+        "content_hash": "sha256:2adcbcaf413b6f88e39ec853242227f85a55eaa116e6354abaa5c5625ab4448d",
+        "local_reference": "deliverables/sources/SRC-SYSTEMS.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-EVIDENCE",
+        "summary": "operational-record retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk",
+        "retrieved_at": "2026-12-01T18:25:39.485Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk/edit"
+        },
+        "content_hash": "sha256:59d5d4d426c66a15634aec5e3163aa11fa8bbcc909518e7bf75406b1cfa566c4",
+        "local_reference": "deliverables/sources/SRC-EVIDENCE.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-CALENDAR",
+        "summary": "operational-record retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA",
+        "retrieved_at": "2026-12-01T18:25:40.294Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA/edit"
+        },
+        "content_hash": "sha256:4a7b89e7fcc003233b8b931640e9df3a14146d735dbe3b3e02288e19e3c6579a",
+        "local_reference": "deliverables/sources/SRC-CALENDAR.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-POLICY",
+        "summary": "internal-policy retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-POLICY"
+        ],
+        "source_role": "internal-policy",
+        "authority": "internal-control",
+        "locator": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856",
+        "retrieved_at": "2026-12-01T18:25:40.870Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 16:59:22 GMT",
+          "etag": "W/\"9b513c6084b70bc25c14ce44da91c5e2\"",
+          "final_url": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856"
+        },
+        "content_hash": "sha256:573ecff6f9189c30d113138bed5b74ceec1eb93303f9f9b55ff42a2751d95e4c",
+        "local_reference": "deliverables/sources/SRC-POLICY.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-LAW",
+        "summary": "official-guidance retrieval attempt: unavailable. HTTP 429; no source content accepted.",
+        "evidence_ids": [
+          "SRC-LAW"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+        "retrieved_at": "2026-12-01T18:25:41.588Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 429,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 429; no source content accepted."
+      },
+      {
+        "id": "SRC-OJ",
+        "summary": "binding-regulation retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-OJ"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+        "retrieved_at": "2026-12-01T18:25:42.710Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+        },
+        "content_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "local_reference": "deliverables/sources/SRC-OJ.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-AMEND",
+        "summary": "binding-regulation retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-AMEND"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744",
+        "retrieved_at": "2026-12-01T18:25:42.818Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744"
+        },
+        "content_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "local_reference": "deliverables/sources/SRC-AMEND.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-CONSOLIDATED",
+        "summary": "binding-regulation retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-CONSOLIDATED"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727",
+        "retrieved_at": "2026-12-01T18:25:42.850Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+        },
+        "content_hash": "sha256:e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "local_reference": "deliverables/sources/SRC-CONSOLIDATED.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-TIME",
+        "summary": "official-guidance retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-TIME"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
+        "retrieved_at": "2026-12-01T18:25:42.883Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 17:20:55 GMT",
+          "etag": "\"1796145655-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+        },
+        "content_hash": "sha256:b53eeb285d1d63b3f3f6247be1315fc2eded3a407ea4ff4fde759c9f3b93038b",
+        "local_reference": "deliverables/sources/SRC-TIME.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      },
+      {
+        "id": "SRC-FAQ",
+        "summary": "official-guidance retrieval attempt: retrieved. HTML bytes captured; source identity, version, and suitability need review.",
+        "evidence_ids": [
+          "SRC-FAQ"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+        "retrieved_at": "2026-12-01T18:25:43.181Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 18:00:15 GMT",
+          "etag": "\"1796148015-gzip\"",
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+        },
+        "content_hash": "sha256:d048400ee435486b875912f5da9a71427a7b7f2af7c929265bf28bf3ac0a3387",
+        "local_reference": "deliverables/sources/SRC-FAQ.html",
+        "attempt_note": "HTML bytes captured; source identity, version, and suitability need review."
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

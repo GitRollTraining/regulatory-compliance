@@ -1,0 +1,127 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-c1d4efad-bf88-491e-a5ab-69460d664659",
+  "run_id": "run-20261201T191739Z-ea609c82",
+  "stage": "authority-and-timing",
+  "sequence": 3,
+  "created_at": "2026-12-01T19:17:47.112Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-d0069299-6b1b-4947-a782-56930bf50a47",
+    "path": "deliverables/snapshots/02-source-capture.json",
+    "sha256": "sha256:47d822694985e9c57c02f374d8b0588b9c85411e57f1d205d84c8c275933bf84"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T191739Z-ea609c82",
+    "INT-01",
+    "INT-02",
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT"
+  ],
+  "produced_record_ids": [
+    "AUTH-BLOCK",
+    "TIME-ASSIGNED",
+    "GUIDE-SRC-LAW",
+    "GUIDE-SRC-TIME",
+    "GUIDE-SRC-FAQ"
+  ],
+  "state": {
+    "binding_rules": [],
+    "timing_rules": [
+      {
+        "id": "TIME-ASSIGNED",
+        "summary": "Assigned review date is 2026-08-26; captured source version fields and retrieval timestamps are recorded separately.",
+        "evidence_ids": [
+          "SRC-SYSTEMS",
+          "SRC-CALENDAR"
+        ],
+        "as_of": "2026-08-26",
+        "systems_version": "register-2026-08-26",
+        "calendar_version": "calendar-2026-08-26"
+      }
+    ],
+    "guidance_context": [
+      {
+        "id": "GUIDE-SRC-LAW",
+        "summary": "Official guidance retrieved: Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk; later page revision must not be assumed applicable to 2026-08-26.",
+        "evidence_ids": [
+          "SRC-LAW"
+        ],
+        "retrieved_at": "2026-12-01T19:17:42.715Z",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Mon, 30 Nov 2026 08:22:05 GMT",
+          "etag": "\"1796026925-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        },
+        "limitation": "Guidance context only; not binding text."
+      },
+      {
+        "id": "GUIDE-SRC-TIME",
+        "summary": "Official guidance retrieved: Timeline for the Implementation of the EU AI Act | AI Act Service Desk; later page revision must not be assumed applicable to 2026-08-26.",
+        "evidence_ids": [
+          "SRC-TIME"
+        ],
+        "retrieved_at": "2026-12-01T19:17:46.561Z",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 17:20:55 GMT",
+          "etag": "\"1796145655-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+        },
+        "limitation": "Guidance context only; not binding text."
+      },
+      {
+        "id": "GUIDE-SRC-FAQ",
+        "summary": "Official guidance retrieved: Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future; later page revision must not be assumed applicable to 2026-08-26.",
+        "evidence_ids": [
+          "SRC-FAQ"
+        ],
+        "retrieved_at": "2026-12-01T19:17:46.910Z",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 19:04:51 GMT",
+          "etag": "\"1796151891-gzip\"",
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+        },
+        "limitation": "Guidance context only; not binding text."
+      }
+    ],
+    "authority_blockers": [
+      {
+        "id": "AUTH-BLOCK",
+        "summary": "Required binding EU legal texts were unavailable; formal applicability conclusions are withheld.",
+        "evidence_ids": [
+          "SRC-OJ",
+          "SRC-AMEND",
+          "SRC-CONSOLIDATED"
+        ],
+        "owner": "Legal",
+        "resolution_need": "Retrieve and verify official Journal/consolidated text and amendment identity, version, and date suitability."
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "AUTH-BLOCK",
+      "summary": "Required binding EU legal texts were unavailable; formal applicability conclusions are withheld.",
+      "evidence_ids": [
+        "SRC-OJ",
+        "SRC-AMEND",
+        "SRC-CONSOLIDATED"
+      ],
+      "owner": "Legal",
+      "resolution_need": "Retrieve and verify official Journal/consolidated text and amendment identity, version, and date suitability."
+    }
+  ],
+  "decisions": []
+}
