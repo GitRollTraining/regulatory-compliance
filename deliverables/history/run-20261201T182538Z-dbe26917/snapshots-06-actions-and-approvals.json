@@ -1,0 +1,76 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-c3ea733c-8617-4fe8-ab3e-52557c127e49",
+  "run_id": "run-20261201T182538Z-dbe26917",
+  "stage": "actions-and-approvals",
+  "sequence": 6,
+  "created_at": "2026-12-01T18:25:43.988Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "snap-82d7f3f0-2211-46d0-9382-60850b565b94",
+    "path": "deliverables/snapshots/05-impact-analysis.json",
+    "sha256": "sha256:25fb98110f4e5db1420f9d90a534a45bd77c995c8bdc7fe6fd2234771d86972b"
+  },
+  "consumed_record_ids": [
+    "STAGE-5-OUTPUT"
+  ],
+  "produced_record_ids": [
+    "STAGE-6-OUTPUT"
+  ],
+  "state": {
+    "proposed_actions": [],
+    "approval_requirements": [
+      {
+        "id": "REQ-AI-003",
+        "summary": "Request current evidence and review for AI-003",
+        "evidence_ids": [
+          "CONFLICT-AI003"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-003",
+        "reviewer": "Legal and system owner",
+        "question": "Article 50 applicability and published-copy metadata require reconciliation",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      },
+      {
+        "id": "REQ-AI-005",
+        "summary": "Request current evidence and review for AI-005",
+        "evidence_ids": [
+          "GAP-AI005"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-005",
+        "reviewer": "Legal and system owner",
+        "question": "Current release, development/acquisition facts and biometric use require owner evidence",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      },
+      {
+        "id": "REQ-AI-007",
+        "summary": "Request current evidence and review for AI-007",
+        "evidence_ids": [
+          "CONFLICT-AI007"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-007",
+        "reviewer": "Legal and system owner",
+        "question": "Disclosure banner inconsistency requires current capture and owner verification",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      },
+      {
+        "id": "REQ-AI-008",
+        "summary": "Request current evidence and review for AI-008",
+        "evidence_ids": [
+          "CONFLICT-AI008"
+        ],
+        "status": "pending",
+        "subject_system_id": "AI-008",
+        "reviewer": "Legal and system owner",
+        "question": "Provenance testing and approval evidence require system-owner resolution",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      }
+    ],
+    "escalations": []
+  },
+  "unresolved": [],
+  "decisions": []
+}

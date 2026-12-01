@@ -1,0 +1,98 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-9c492493-21a2-4040-a479-4f4d4a0b2cdf",
+  "run_id": "run-20261201T182538Z-dbe26917",
+  "stage": "publication-validation",
+  "sequence": 7,
+  "created_at": "2026-12-01T18:25:43.990Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "snap-c3ea733c-8617-4fe8-ab3e-52557c127e49",
+    "path": "deliverables/snapshots/06-actions-and-approvals.json",
+    "sha256": "sha256:a8c338afb66892ec4b521ac8febf3ffe38fd06fb4292479c25ace692ec936dff"
+  },
+  "consumed_record_ids": [
+    "STAGE-6-OUTPUT"
+  ],
+  "produced_record_ids": [
+    "STAGE-7-OUTPUT"
+  ],
+  "state": {
+    "artifacts": [
+      {
+        "id": "ART-REGISTER",
+        "path": "deliverables/impact-register.csv",
+        "sha256": "sha256:f2860da0aa708b4a6569e6c66dfc2341ec513f0d7ca1a4b4f771df5920117eb4",
+        "validation_status": "valid"
+      },
+      {
+        "id": "ART-BRIEF",
+        "path": "deliverables/compliance-brief.md",
+        "sha256": "sha256:6077b1281fe77cc8d09a3a386dc542238c4638071eec3b3d97767adb3556ec64",
+        "validation_status": "valid"
+      },
+      {
+        "id": "ART-CALENDAR",
+        "path": "deliverables/action-calendar.ics",
+        "sha256": "sha256:7a0d51da053984db39952ccb1face17c130b7f26bbacc117d57d390ca75e7eeb",
+        "validation_status": "valid"
+      }
+    ],
+    "validation_checks": [
+      {
+        "id": "VAL-SOURCE-ATTEMPTS",
+        "summary": "10 source attempts recorded",
+        "evidence_ids": [
+          "SRC-SYSTEMS",
+          "SRC-EVIDENCE",
+          "SRC-CALENDAR",
+          "SRC-POLICY",
+          "SRC-LAW",
+          "SRC-OJ",
+          "SRC-AMEND",
+          "SRC-CONSOLIDATED",
+          "SRC-TIME",
+          "SRC-FAQ"
+        ]
+      },
+      {
+        "id": "VAL-ARTIFACT-BINDINGS",
+        "summary": "Final draft hashes and review request bindings recorded",
+        "evidence_ids": [
+          "ART-REGISTER",
+          "ART-BRIEF",
+          "ART-CALENDAR"
+        ]
+      }
+    ],
+    "publication_status": "validated",
+    "review_request_bindings": [
+      {
+        "request_id": "REQ-AI-003",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:6077b1281fe77cc8d09a3a386dc542238c4638071eec3b3d97767adb3556ec64",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      },
+      {
+        "request_id": "REQ-AI-005",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:6077b1281fe77cc8d09a3a386dc542238c4638071eec3b3d97767adb3556ec64",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      },
+      {
+        "request_id": "REQ-AI-007",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:6077b1281fe77cc8d09a3a386dc542238c4638071eec3b3d97767adb3556ec64",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      },
+      {
+        "request_id": "REQ-AI-008",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:6077b1281fe77cc8d09a3a386dc542238c4638071eec3b3d97767adb3556ec64",
+        "run_id": "run-20261201T182538Z-dbe26917"
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

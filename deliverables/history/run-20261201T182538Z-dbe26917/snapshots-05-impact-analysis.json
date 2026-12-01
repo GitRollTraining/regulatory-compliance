@@ -1,0 +1,227 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-82d7f3f0-2211-46d0-9382-60850b565b94",
+  "run_id": "run-20261201T182538Z-dbe26917",
+  "stage": "impact-analysis",
+  "sequence": 5,
+  "created_at": "2026-12-01T18:25:43.987Z",
+  "status": "partial",
+  "predecessor": {
+    "snapshot_id": "snap-211739e0-bfeb-4a36-bd33-6879166b0f39",
+    "path": "deliverables/snapshots/04-evidence-reconciliation.json",
+    "sha256": "sha256:0005b7044f237112aa689f492cc100e85ad4d943f204f2ec92bd6e8970639ef6"
+  },
+  "consumed_record_ids": [
+    "STAGE-4-OUTPUT"
+  ],
+  "produced_record_ids": [
+    "STAGE-5-OUTPUT"
+  ],
+  "state": {
+    "impacts": [
+      {
+        "id": "IMP-AI-003",
+        "summary": "Article 50 applicability and published-copy metadata require reconciliation",
+        "evidence_ids": [
+          "CONFLICT-AI003"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-003",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      },
+      {
+        "id": "IMP-AI-005",
+        "summary": "Current release, development/acquisition facts and biometric use require owner evidence",
+        "evidence_ids": [
+          "GAP-AI005"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-005",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      },
+      {
+        "id": "IMP-AI-007",
+        "summary": "Disclosure banner inconsistency requires current capture and owner verification",
+        "evidence_ids": [
+          "CONFLICT-AI007"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-007",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      },
+      {
+        "id": "IMP-AI-008",
+        "summary": "Provenance testing and approval evidence require system-owner resolution",
+        "evidence_ids": [
+          "CONFLICT-AI008"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-008",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      }
+    ],
+    "unaffected_items": [],
+    "conflicts": [
+      {
+        "id": "CONFLICT-AI003",
+        "summary": "Interview-disclosed published-copy metadata conflict REC-003.",
+        "evidence_ids": [
+          "INT-01"
+        ]
+      },
+      {
+        "id": "CONFLICT-AI007",
+        "summary": "Interview reports owner-described banner absent from capture.",
+        "evidence_ids": [
+          "INT-01",
+          "INT-02"
+        ]
+      },
+      {
+        "id": "CONFLICT-AI008",
+        "summary": "Interview reports missing machine-readable provenance testing/approval evidence.",
+        "evidence_ids": [
+          "INT-02"
+        ]
+      }
+    ],
+    "evidence_gaps": [
+      {
+        "id": "GAP-AI005",
+        "summary": "Current release, development records, biometric-use facts, and acquisition arrangement remain unresolved.",
+        "evidence_ids": [
+          "INT-01",
+          "INT-02"
+        ],
+        "owner": "AI-005 system owner"
+      }
+    ],
+    "unresolved_items": [
+      {
+        "id": "GAP-AI005",
+        "summary": "Current release, development records, biometric-use facts, and acquisition arrangement remain unresolved.",
+        "evidence_ids": [
+          "INT-01",
+          "INT-02"
+        ],
+        "owner": "AI-005 system owner"
+      },
+      {
+        "id": "IMP-AI-003",
+        "summary": "Article 50 applicability and published-copy metadata require reconciliation",
+        "evidence_ids": [
+          "CONFLICT-AI003"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-003",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      },
+      {
+        "id": "IMP-AI-005",
+        "summary": "Current release, development/acquisition facts and biometric use require owner evidence",
+        "evidence_ids": [
+          "GAP-AI005"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-005",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      },
+      {
+        "id": "IMP-AI-007",
+        "summary": "Disclosure banner inconsistency requires current capture and owner verification",
+        "evidence_ids": [
+          "CONFLICT-AI007"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-007",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      },
+      {
+        "id": "IMP-AI-008",
+        "summary": "Provenance testing and approval evidence require system-owner resolution",
+        "evidence_ids": [
+          "CONFLICT-AI008"
+        ],
+        "state": "unresolved",
+        "system_id": "AI-008",
+        "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+        "owner": "Legal and system owner (confirm named owner)",
+        "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "GAP-AI005",
+      "summary": "Current release, development records, biometric-use facts, and acquisition arrangement remain unresolved.",
+      "evidence_ids": [
+        "INT-01",
+        "INT-02"
+      ],
+      "owner": "AI-005 system owner"
+    },
+    {
+      "id": "IMP-AI-003",
+      "summary": "Article 50 applicability and published-copy metadata require reconciliation",
+      "evidence_ids": [
+        "CONFLICT-AI003"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-003",
+      "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+      "owner": "Legal and system owner (confirm named owner)",
+      "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+    },
+    {
+      "id": "IMP-AI-005",
+      "summary": "Current release, development/acquisition facts and biometric use require owner evidence",
+      "evidence_ids": [
+        "GAP-AI005"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-005",
+      "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+      "owner": "Legal and system owner (confirm named owner)",
+      "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+    },
+    {
+      "id": "IMP-AI-007",
+      "summary": "Disclosure banner inconsistency requires current capture and owner verification",
+      "evidence_ids": [
+        "CONFLICT-AI007"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-007",
+      "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+      "owner": "Legal and system owner (confirm named owner)",
+      "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+    },
+    {
+      "id": "IMP-AI-008",
+      "summary": "Provenance testing and approval evidence require system-owner resolution",
+      "evidence_ids": [
+        "CONFLICT-AI008"
+      ],
+      "state": "unresolved",
+      "system_id": "AI-008",
+      "rule_ref": "EU AI Act Article 50 (specific provision pending Legal review)",
+      "owner": "Legal and system owner (confirm named owner)",
+      "rationale": "Interview disclosure identifies this issue; source evidence and legal applicability are unverified."
+    }
+  ],
+  "decisions": []
+}

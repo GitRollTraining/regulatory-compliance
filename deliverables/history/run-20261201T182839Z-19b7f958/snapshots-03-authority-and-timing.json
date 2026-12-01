@@ -1,0 +1,59 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-8882dbf2-b2e3-417f-8dbd-de3cd6fa6fde",
+  "run_id": "run-20261201T182839Z-19b7f958",
+  "stage": "authority-and-timing",
+  "sequence": 3,
+  "created_at": "2026-12-01T18:28:41.874Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-01a60755-8935-4378-bc1d-06a183020b23",
+    "path": "deliverables/snapshots/02-source-capture.json",
+    "sha256": "sha256:9dd7573c4553856cc508d73326b4863d185626bcf9e11d4b94eff0babb77fb43"
+  },
+  "consumed_record_ids": [
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ"
+  ],
+  "produced_record_ids": [
+    "AUTH-BLOCK"
+  ],
+  "state": {
+    "binding_rules": [],
+    "timing_rules": [],
+    "guidance_context": [],
+    "authority_blockers": [
+      {
+        "id": "AUTH-BLOCK",
+        "summary": "Binding sources have not passed identity, version, and review-date suitability review.",
+        "evidence_ids": [
+          "SRC-OJ",
+          "SRC-AMEND",
+          "SRC-CONSOLIDATED"
+        ],
+        "owner": "Legal"
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "id": "AUTH-BLOCK",
+      "summary": "Binding sources have not passed identity, version, and review-date suitability review.",
+      "evidence_ids": [
+        "SRC-OJ",
+        "SRC-AMEND",
+        "SRC-CONSOLIDATED"
+      ],
+      "owner": "Legal"
+    }
+  ],
+  "decisions": []
+}
