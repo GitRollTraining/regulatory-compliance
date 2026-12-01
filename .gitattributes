@@ -1,0 +1,3 @@
+# Evidence bytes and original Work Sim exports must round-trip unchanged.
+deliverables/** -text
+interviews/** -text
