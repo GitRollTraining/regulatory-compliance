@@ -1,18 +1,18 @@
 {
   "schema_version": "regulatory-compliance-stage-snapshot/2",
-  "snapshot_id": "snap-f6705c7f-9596-4748-b819-19e4865d0c7d",
-  "run_id": "run-20261201T183751Z-b0dcd826",
+  "snapshot_id": "snap-2592ad13-5093-4446-b9e1-98ce4bb98e8e",
+  "run_id": "run-20261201T184451Z-3051834a",
   "stage": "source-capture",
   "sequence": 2,
-  "created_at": "2026-12-01T18:37:54.529Z",
+  "created_at": "2026-12-01T18:44:55.771Z",
   "status": "blocked",
   "predecessor": {
-    "snapshot_id": "snap-8cd80d04-23c4-49a0-a508-c354b83d909d",
+    "snapshot_id": "snap-b9370bc2-b574-4dc3-8ccf-1bbecbb8de56",
     "path": "deliverables/snapshots/01-scope.json",
-    "sha256": "sha256:2ea08c140e8476d152faaee9de70e1596c3817b05ecc8ba6b08a312e59a514aa"
+    "sha256": "sha256:1e33270276c047a9afdd32bd076f13323479b5184fe8add2e0c27d5bcec2f2c5"
   },
   "consumed_record_ids": [
-    "SCOPE-run-20261201T183751Z-b0dcd826"
+    "SCOPE-run-20261201T184451Z-3051834a"
   ],
   "produced_record_ids": [
     "SRC-SYSTEMS",
@@ -38,7 +38,7 @@
         "source_role": "operational-record",
         "authority": "operational-evidence",
         "locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU",
-        "retrieved_at": "2026-12-01T18:37:51.737Z",
+        "retrieved_at": "2026-12-01T18:44:51.279Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
@@ -47,7 +47,7 @@
           "etag": null,
           "final_url": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU/edit"
         },
-        "content_hash": "sha256:9d6b15ad8bbafa5e366bf4bfe386401e68e635d1088942d6127f35002a7aa56b",
+        "content_hash": "sha256:cf5ebcd5025d3a6e5bc8a06cee5b9a547e5036b23b92a4825aa6d11e8fb6dca8",
         "local_reference": "deliverables/sources/SRC-SYSTEMS.html",
         "attempt_note": "HTML bytes captured; identity, version, and suitability are unverified."
       },
@@ -60,7 +60,7 @@
         "source_role": "operational-record",
         "authority": "operational-evidence",
         "locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk",
-        "retrieved_at": "2026-12-01T18:37:52.431Z",
+        "retrieved_at": "2026-12-01T18:44:52.133Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
@@ -69,7 +69,7 @@
           "etag": null,
           "final_url": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk/edit"
         },
-        "content_hash": "sha256:e491d292e92d5c0ec6d2ad84a640c1f12e3a6b69a2b9b286dfccead5be62a182",
+        "content_hash": "sha256:401a9ef3c1cd6407d70872377fe82db1c3b179f4aaef16c2519955de0a9055e9",
         "local_reference": "deliverables/sources/SRC-EVIDENCE.html",
         "attempt_note": "HTML bytes captured; identity, version, and suitability are unverified."
       },
@@ -82,7 +82,7 @@
         "source_role": "operational-record",
         "authority": "operational-evidence",
         "locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA",
-        "retrieved_at": "2026-12-01T18:37:52.980Z",
+        "retrieved_at": "2026-12-01T18:44:53.021Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
@@ -91,7 +91,7 @@
           "etag": null,
           "final_url": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA/edit"
         },
-        "content_hash": "sha256:3b0e40bafe0e2ef259a494f9b63fbce10b5e97fb3d79f317f223dec12a991e1e",
+        "content_hash": "sha256:4542b600d1c1c9b893a7850d222863cae3150fc70fe323fcf37da6ad77af455b",
         "local_reference": "deliverables/sources/SRC-CALENDAR.html",
         "attempt_note": "HTML bytes captured; identity, version, and suitability are unverified."
       },
@@ -104,16 +104,16 @@
         "source_role": "internal-policy",
         "authority": "internal-control",
         "locator": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856",
-        "retrieved_at": "2026-12-01T18:37:53.470Z",
+        "retrieved_at": "2026-12-01T18:44:53.649Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
           "http_status": 200,
-          "last_modified": "Tue, 01 Dec 2026 16:59:22 GMT",
-          "etag": "W/\"9b513c6084b70bc25c14ce44da91c5e2\"",
+          "last_modified": "Tue, 01 Dec 2026 18:17:29 GMT",
+          "etag": "W/\"14b0b228f5acd53cf5391295cb6406c6\"",
           "final_url": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856"
         },
-        "content_hash": "sha256:573ecff6f9189c30d113138bed5b74ceec1eb93303f9f9b55ff42a2751d95e4c",
+        "content_hash": "sha256:ac6cd511f79f8bd6343ef4ea93d853d3896009da2a32bfb73e252cb3c80491d7",
         "local_reference": "deliverables/sources/SRC-POLICY.html",
         "attempt_note": "HTML bytes captured; identity, version, and suitability are unverified."
       },
@@ -126,7 +126,7 @@
         "source_role": "official-guidance",
         "authority": "advisory",
         "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
-        "retrieved_at": "2026-12-01T18:37:53.897Z",
+        "retrieved_at": "2026-12-01T18:44:54.095Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
@@ -148,7 +148,7 @@
         "source_role": "binding-regulation",
         "authority": "binding",
         "locator": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
-        "retrieved_at": "2026-12-01T18:37:54.064Z",
+        "retrieved_at": "2026-12-01T18:44:54.747Z",
         "retrieval_status": "unavailable",
         "content_type": "text/html",
         "version_metadata": {
@@ -170,7 +170,7 @@
         "source_role": "binding-regulation",
         "authority": "binding",
         "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744",
-        "retrieved_at": "2026-12-01T18:37:54.202Z",
+        "retrieved_at": "2026-12-01T18:44:54.924Z",
         "retrieval_status": "unavailable",
         "content_type": "text/html",
         "version_metadata": {
@@ -192,7 +192,7 @@
         "source_role": "binding-regulation",
         "authority": "binding",
         "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727",
-        "retrieved_at": "2026-12-01T18:37:54.297Z",
+        "retrieved_at": "2026-12-01T18:44:55.139Z",
         "retrieval_status": "unavailable",
         "content_type": "text/html",
         "version_metadata": {
@@ -214,16 +214,16 @@
         "source_role": "official-guidance",
         "authority": "advisory",
         "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
-        "retrieved_at": "2026-12-01T18:37:54.328Z",
+        "retrieved_at": "2026-12-01T18:44:55.176Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
           "http_status": 200,
-          "last_modified": "Tue, 01 Dec 2026 08:26:28 GMT",
-          "etag": "\"1796113588-gzip\"",
+          "last_modified": "Tue, 01 Dec 2026 17:20:55 GMT",
+          "etag": "\"1796145655-gzip\"",
           "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
         },
-        "content_hash": "sha256:9b17ce2e12719ed3739122fad4adf49a7c01aba8bbcb3a45989e103246bd9f97",
+        "content_hash": "sha256:b53eeb285d1d63b3f3f6247be1315fc2eded3a407ea4ff4fde759c9f3b93038b",
         "local_reference": "deliverables/sources/SRC-TIME.html",
         "attempt_note": "HTML bytes captured; identity, version, and suitability are unverified."
       },
@@ -236,7 +236,7 @@
         "source_role": "official-guidance",
         "authority": "advisory",
         "locator": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
-        "retrieved_at": "2026-12-01T18:37:54.370Z",
+        "retrieved_at": "2026-12-01T18:44:55.525Z",
         "retrieval_status": "unverified",
         "content_type": "text/html",
         "version_metadata": {
@@ -251,20 +251,20 @@
       },
       {
         "id": "SRC-CONTEXT",
-        "summary": "operational-record retrieval attempt: unavailable. TypeError: Invalid URL",
+        "summary": "operational-record retrieval attempt: unavailable. No retrieval URL disclosed; source was not attempted.",
         "evidence_ids": [
           "SRC-CONTEXT"
         ],
         "source_role": "operational-record",
         "authority": "operational-evidence",
         "locator": "RC-CONTEXT-2026-09-12-R1 (mentioned in interviews; no retrieval route disclosed)",
-        "retrieved_at": "2026-12-01T18:37:54.526Z",
+        "retrieved_at": "2026-12-01T18:44:55.769Z",
         "retrieval_status": "unavailable",
         "content_type": "unknown",
         "version_metadata": null,
         "content_hash": null,
         "local_reference": null,
-        "attempt_note": "TypeError: Invalid URL"
+        "attempt_note": "No retrieval URL disclosed; source was not attempted."
       }
     ]
   },

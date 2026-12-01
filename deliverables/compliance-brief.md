@@ -1,6 +1,6 @@
 # Regulatory Change Impact Brief — DRAFT
 
-Run ID: `run-20261201T183751Z-b0dcd826`  
+Run ID: `run-20261201T184451Z-3051834a`  
 As-of date: **2026-08-26**  
 Recipients: Legal and Operations  
 Run status: **blocked**  
@@ -19,7 +19,7 @@ Live attempts: 11. Captured responses require document identity, version, and re
 
 ## Proposed actions and dates
 
-No dated action is supportable from the verified evidence. The local calendar is empty. Requests in stage 06 are pending drafts and are not represented as sent.
+No dated action is supportable from the verified evidence. The local calendar is empty. Review requests REQ-AI-003, REQ-AI-005, REQ-AI-007, and REQ-AI-008 are pending drafts in stage 06; none is represented as sent. Each asks for current evidence and Legal review of its cited unresolved impact.
 
 ## Decisions requested
 

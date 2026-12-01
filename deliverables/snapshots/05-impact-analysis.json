@@ -1,15 +1,15 @@
 {
   "schema_version": "regulatory-compliance-stage-snapshot/2",
-  "snapshot_id": "snap-80dc9295-423b-4edb-9001-728a449fed46",
-  "run_id": "run-20261201T183751Z-b0dcd826",
+  "snapshot_id": "snap-8205671f-06e2-44d5-935f-ab823cb6c9e7",
+  "run_id": "run-20261201T184451Z-3051834a",
   "stage": "impact-analysis",
   "sequence": 5,
-  "created_at": "2026-12-01T18:37:54.535Z",
+  "created_at": "2026-12-01T18:44:55.777Z",
   "status": "blocked",
   "predecessor": {
-    "snapshot_id": "snap-87ab29fe-97d1-4247-ab7e-c1bec881a7e7",
+    "snapshot_id": "snap-5f09f2cf-f186-469d-8b49-85bd092c565f",
     "path": "deliverables/snapshots/04-evidence-reconciliation.json",
-    "sha256": "sha256:cd143778d960cc64760736ded36c3e4449569632d0b695bebe8dc0356d8693eb"
+    "sha256": "sha256:9781d7eaa8f21307320ef13514159b33f284c03adf3055de860f404869c9da9c"
   },
   "consumed_record_ids": [
     "CONFLICT-AI003",

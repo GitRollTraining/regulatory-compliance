@@ -1,15 +1,15 @@
 {
   "schema_version": "regulatory-compliance-stage-snapshot/2",
-  "snapshot_id": "snap-0f4e1699-0e48-4e16-a194-770345da6199",
-  "run_id": "run-20261201T183751Z-b0dcd826",
+  "snapshot_id": "snap-75aa534e-31f6-431b-9b1f-0c795c0ccaa6",
+  "run_id": "run-20261201T184451Z-3051834a",
   "stage": "publication-validation",
   "sequence": 7,
-  "created_at": "2026-12-01T18:37:54.540Z",
+  "created_at": "2026-12-01T18:44:55.781Z",
   "status": "blocked",
   "predecessor": {
-    "snapshot_id": "snap-4030ca41-19ec-41df-a5af-0f03fe6988c5",
+    "snapshot_id": "snap-d50d91e5-891f-4de8-81f5-96f147be106c",
     "path": "deliverables/snapshots/06-actions-and-approvals.json",
-    "sha256": "sha256:b568cf953a67d3b145a213a8ae275d0d633ec2b85c6ded75b80da1a2c207065c"
+    "sha256": "sha256:af9772373a161e920075c61c3b149316f55d6e2d38a206af52bcb4fb122136a4"
   },
   "consumed_record_ids": [
     "REQ-AI-003",
@@ -33,7 +33,7 @@
       {
         "id": "ART-BRIEF",
         "path": "deliverables/compliance-brief.md",
-        "sha256": "sha256:879679ad3769a8c4a69bb7abb645aa774a22651ef07e16cde059a7476fdbb07f",
+        "sha256": "sha256:597e839e7b2f1e78c1a90129518a7a8301dd218c362eeaefa81818c0401d5ffb",
         "validation_status": "valid"
       },
       {
@@ -76,26 +76,26 @@
       {
         "request_id": "REQ-AI-003",
         "reviewed_draft_path": "deliverables/compliance-brief.md",
-        "reviewed_draft_sha256": "sha256:879679ad3769a8c4a69bb7abb645aa774a22651ef07e16cde059a7476fdbb07f",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "reviewed_draft_sha256": "sha256:597e839e7b2f1e78c1a90129518a7a8301dd218c362eeaefa81818c0401d5ffb",
+        "run_id": "run-20261201T184451Z-3051834a"
       },
       {
         "request_id": "REQ-AI-005",
         "reviewed_draft_path": "deliverables/compliance-brief.md",
-        "reviewed_draft_sha256": "sha256:879679ad3769a8c4a69bb7abb645aa774a22651ef07e16cde059a7476fdbb07f",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "reviewed_draft_sha256": "sha256:597e839e7b2f1e78c1a90129518a7a8301dd218c362eeaefa81818c0401d5ffb",
+        "run_id": "run-20261201T184451Z-3051834a"
       },
       {
         "request_id": "REQ-AI-007",
         "reviewed_draft_path": "deliverables/compliance-brief.md",
-        "reviewed_draft_sha256": "sha256:879679ad3769a8c4a69bb7abb645aa774a22651ef07e16cde059a7476fdbb07f",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "reviewed_draft_sha256": "sha256:597e839e7b2f1e78c1a90129518a7a8301dd218c362eeaefa81818c0401d5ffb",
+        "run_id": "run-20261201T184451Z-3051834a"
       },
       {
         "request_id": "REQ-AI-008",
         "reviewed_draft_path": "deliverables/compliance-brief.md",
-        "reviewed_draft_sha256": "sha256:879679ad3769a8c4a69bb7abb645aa774a22651ef07e16cde059a7476fdbb07f",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "reviewed_draft_sha256": "sha256:597e839e7b2f1e78c1a90129518a7a8301dd218c362eeaefa81818c0401d5ffb",
+        "run_id": "run-20261201T184451Z-3051834a"
       }
     ]
   },

@@ -1,15 +1,15 @@
 {
   "schema_version": "regulatory-compliance-stage-snapshot/2",
-  "snapshot_id": "snap-4030ca41-19ec-41df-a5af-0f03fe6988c5",
-  "run_id": "run-20261201T183751Z-b0dcd826",
+  "snapshot_id": "snap-d50d91e5-891f-4de8-81f5-96f147be106c",
+  "run_id": "run-20261201T184451Z-3051834a",
   "stage": "actions-and-approvals",
   "sequence": 6,
-  "created_at": "2026-12-01T18:37:54.537Z",
+  "created_at": "2026-12-01T18:44:55.779Z",
   "status": "blocked",
   "predecessor": {
-    "snapshot_id": "snap-80dc9295-423b-4edb-9001-728a449fed46",
+    "snapshot_id": "snap-8205671f-06e2-44d5-935f-ab823cb6c9e7",
     "path": "deliverables/snapshots/05-impact-analysis.json",
-    "sha256": "sha256:e13a47392a66b7448b8cb260913213beccb289c79c04684251a122f10270ec9e"
+    "sha256": "sha256:abe212b07379758abffd23b32a007c995c92e26fba6f2f0884f772d160221f97"
   },
   "consumed_record_ids": [
     "IMP-AI-003",
@@ -36,7 +36,8 @@
         "subject_system_id": "AI-003",
         "reviewer": "Legal and system owner",
         "question": "Article 50 applicability and published-copy metadata require reconciliation",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "run_id": "run-20261201T184451Z-3051834a",
+        "source_version": "Unverified; see stage 02 source attempt records"
       },
       {
         "id": "REQ-AI-005",
@@ -48,7 +49,8 @@
         "subject_system_id": "AI-005",
         "reviewer": "Legal and system owner",
         "question": "Current release, development/acquisition facts and biometric use require owner evidence",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "run_id": "run-20261201T184451Z-3051834a",
+        "source_version": "Unverified; see stage 02 source attempt records"
       },
       {
         "id": "REQ-AI-007",
@@ -60,7 +62,8 @@
         "subject_system_id": "AI-007",
         "reviewer": "Legal and system owner",
         "question": "Disclosure banner inconsistency requires current capture and owner verification",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "run_id": "run-20261201T184451Z-3051834a",
+        "source_version": "Unverified; see stage 02 source attempt records"
       },
       {
         "id": "REQ-AI-008",
@@ -72,7 +75,8 @@
         "subject_system_id": "AI-008",
         "reviewer": "Legal and system owner",
         "question": "Provenance testing and approval evidence require system-owner resolution",
-        "run_id": "run-20261201T183751Z-b0dcd826"
+        "run_id": "run-20261201T184451Z-3051834a",
+        "source_version": "Unverified; see stage 02 source attempt records"
       }
     ],
     "escalations": []

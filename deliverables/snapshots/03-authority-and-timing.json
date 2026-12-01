@@ -1,15 +1,15 @@
 {
   "schema_version": "regulatory-compliance-stage-snapshot/2",
-  "snapshot_id": "snap-c7000dfa-5ef5-47d1-8277-74bfa1011421",
-  "run_id": "run-20261201T183751Z-b0dcd826",
+  "snapshot_id": "snap-3c01065c-00b6-4186-88f8-b61f13ac7436",
+  "run_id": "run-20261201T184451Z-3051834a",
   "stage": "authority-and-timing",
   "sequence": 3,
-  "created_at": "2026-12-01T18:37:54.531Z",
+  "created_at": "2026-12-01T18:44:55.773Z",
   "status": "blocked",
   "predecessor": {
-    "snapshot_id": "snap-f6705c7f-9596-4748-b819-19e4865d0c7d",
+    "snapshot_id": "snap-2592ad13-5093-4446-b9e1-98ce4bb98e8e",
     "path": "deliverables/snapshots/02-source-capture.json",
-    "sha256": "sha256:70221621836247ff059b59e79200172ead4970d7a79e05fa80dd7f3925aa3fb4"
+    "sha256": "sha256:01fe2e83058f6a326a7fd0433506d672959e30130ac62e083d518603d24b98ec"
   },
   "consumed_record_ids": [
     "SRC-SYSTEMS",

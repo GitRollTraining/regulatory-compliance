@@ -9,7 +9,7 @@ Prepare a review-ready draft for Legal and Operations from current disclosed com
 
 ## Run
 
-From the repository root, execute `node regulatory-change-impact-brief/scripts/run.mjs --config regulatory-change-impact-brief/references/sources.json`. Node.js 20 or newer is required. The command uses built-in Node modules and has no package dependencies. Do not place credentials in the repository.
+From the repository root, execute `node --use-system-ca regulatory-change-impact-brief/scripts/run.mjs --config regulatory-change-impact-brief/references/sources.json`. Node.js 22 or newer is required. The command uses built-in Node modules and has no package dependencies. Do not place credentials in the repository.
 
 Before a run, review `references/decisions.md` and `references/sources.json`. Source locators are runtime inputs and must be refreshed from the stakeholder-disclosed routes. The fixed assignment as-of date is 2026-08-26; source retrieval time and source-effective/revision dates remain separate. A later-dated source may be retained as evidence but cannot establish a historical fact unless it expressly establishes that fact as of the review date.
 
