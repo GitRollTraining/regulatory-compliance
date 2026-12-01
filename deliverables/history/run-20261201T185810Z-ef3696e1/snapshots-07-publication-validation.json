@@ -1,0 +1,237 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-b8c29464-d521-4a0c-8592-b6560c1f6743",
+  "run_id": "run-20261201T185810Z-ef3696e1",
+  "stage": "publication-validation",
+  "sequence": 7,
+  "created_at": "2026-12-01T18:58:15.749Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-d36af32c-5e93-4778-8818-3a1d23041cc7",
+    "path": "deliverables/snapshots/06-actions-and-approvals.json",
+    "sha256": "sha256:3463a38291494ddf638aa5072400a0ff4bd062b210eb0411b2319a6199133819"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T185810Z-ef3696e1",
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT",
+    "AUTH-BLOCK",
+    "TIME-ASSIGNED",
+    "GUIDE-SRC-LAW",
+    "GUIDE-SRC-TIME",
+    "GUIDE-SRC-FAQ",
+    "SYS-AI-001",
+    "SYS-AI-002",
+    "SYS-AI-003",
+    "SYS-AI-004",
+    "SYS-AI-005",
+    "SYS-AI-006",
+    "SYS-AI-007",
+    "SYS-AI-008",
+    "SYS-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "SYS-",
+    "EVD-REC-001",
+    "EVD-REC-002",
+    "EVD-REC-003",
+    "EVD-REC-004",
+    "EVD-REC-005",
+    "EVD-REC-006",
+    "EVD-REC-007",
+    "EVD-REC-008",
+    "EVD-REC-009",
+    "EVD-REC-010",
+    "EVD-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "EVD-",
+    "CAL-ACT-001",
+    "CAL-ACT-002",
+    "CAL-ACT-003",
+    "CAL-ACT-004",
+    "CAL-ACT-005",
+    "CAL-ACT-006",
+    "CAL-ACT-007",
+    "CAL-ACT-008",
+    "CAL-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "CAL-",
+    "CONFLICT-REC-003",
+    "CONFLICT-REC-008",
+    "GAP-REC-002",
+    "GAP-REC-004",
+    "GAP-REC-005",
+    "GAP-REC-009",
+    "GAP-REC-010",
+    "DATA-SRC-SYSTEMS-1",
+    "DATA-SRC-SYSTEMS-2",
+    "DATA-SRC-SYSTEMS-3",
+    "DATA-SRC-SYSTEMS-4",
+    "DATA-SRC-SYSTEMS-5",
+    "DATA-SRC-SYSTEMS-6",
+    "DATA-SRC-SYSTEMS-7",
+    "DATA-SRC-SYSTEMS-8",
+    "DATA-SRC-SYSTEMS-9",
+    "DATA-SRC-EVIDENCE-1",
+    "DATA-SRC-EVIDENCE-2",
+    "DATA-SRC-EVIDENCE-3",
+    "DATA-SRC-EVIDENCE-4",
+    "DATA-SRC-EVIDENCE-5",
+    "DATA-SRC-CALENDAR-1",
+    "IMP-AI-001",
+    "IMP-AI-002",
+    "IMP-AI-003",
+    "IMP-AI-004",
+    "IMP-AI-005",
+    "IMP-AI-006",
+    "IMP-AI-007",
+    "IMP-AI-008",
+    "IMP-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "IMP-",
+    "ACT-001",
+    "ACT-002",
+    "ACT-003",
+    "ACT-004",
+    "ACT-005",
+    "ACT-006",
+    "ACT-007",
+    "ACT-008",
+    "Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "",
+    "REQ-AI-001",
+    "REQ-AI-002",
+    "REQ-AI-003",
+    "REQ-AI-004",
+    "REQ-AI-005",
+    "REQ-AI-006",
+    "REQ-AI-007",
+    "REQ-AI-008",
+    "REQ-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+    "REQ-"
+  ],
+  "produced_record_ids": [
+    "ART-REGISTER",
+    "ART-BRIEF",
+    "ART-CALENDAR"
+  ],
+  "state": {
+    "artifacts": [
+      {
+        "id": "ART-REGISTER",
+        "path": "deliverables/impact-register.csv",
+        "sha256": "sha256:9a002ee967d86625f67f725690c60ffc6df43c8a17f026255da998bed851497d",
+        "validation_status": "valid"
+      },
+      {
+        "id": "ART-BRIEF",
+        "path": "deliverables/compliance-brief.md",
+        "sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "validation_status": "valid"
+      },
+      {
+        "id": "ART-CALENDAR",
+        "path": "deliverables/action-calendar.ics",
+        "sha256": "sha256:a7eb506b9032718e6f89bbc9809e7ef51226319b0b79230ce2c9e4e2714cf1e6",
+        "validation_status": "valid"
+      }
+    ],
+    "validation_checks": [
+      {
+        "id": "VAL-SOURCE-ATTEMPTS",
+        "summary": "11 source attempts recorded",
+        "evidence_ids": [
+          "SRC-SYSTEMS",
+          "SRC-EVIDENCE",
+          "SRC-CALENDAR",
+          "SRC-POLICY",
+          "SRC-LAW",
+          "SRC-OJ",
+          "SRC-AMEND",
+          "SRC-CONSOLIDATED",
+          "SRC-TIME",
+          "SRC-FAQ",
+          "SRC-CONTEXT"
+        ]
+      },
+      {
+        "id": "VAL-ARTIFACT-BINDINGS",
+        "summary": "Final draft hashes and review request bindings recorded",
+        "evidence_ids": [
+          "ART-REGISTER",
+          "ART-BRIEF",
+          "ART-CALENDAR"
+        ]
+      }
+    ],
+    "publication_status": "blocked",
+    "review_request_bindings": [
+      {
+        "request_id": "REQ-AI-001",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-002",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-003",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-004",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-005",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-006",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-007",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-AI-008",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-Quotes are not sourced from all markets and may be delayed up to 20 minutes. Information is provided 'as is' and solely for informational purposes, not for trading purposes or advice. Disclaimer",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      },
+      {
+        "request_id": "REQ-",
+        "reviewed_draft_path": "deliverables/compliance-brief.md",
+        "reviewed_draft_sha256": "sha256:a4f74f940be9fbc2b3b692914e937394a75ca513d21195ea6b3e0358b36adf75",
+        "run_id": "run-20261201T185810Z-ef3696e1"
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

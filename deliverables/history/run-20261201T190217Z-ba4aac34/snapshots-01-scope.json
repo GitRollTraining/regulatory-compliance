@@ -1,0 +1,58 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-bac244a6-9737-4682-885d-519faf31aceb",
+  "run_id": "run-20261201T190217Z-ba4aac34",
+  "stage": "scope",
+  "sequence": 1,
+  "created_at": "2026-12-01T19:02:23.833Z",
+  "status": "complete",
+  "predecessor": null,
+  "consumed_record_ids": [],
+  "produced_record_ids": [
+    "SCOPE-run-20261201T190217Z-ba4aac34"
+  ],
+  "state": {
+    "as_of": "2026-08-26T00:00:00Z",
+    "review_type": "EU AI Act Article 50 change-impact review",
+    "systems_in_scope": [
+      "AI-001",
+      "AI-002",
+      "AI-003",
+      "AI-004",
+      "AI-005",
+      "AI-006",
+      "AI-007",
+      "AI-008"
+    ],
+    "audiences": [
+      "Legal",
+      "Operations"
+    ],
+    "approval_gates": [
+      "System owners verify facts",
+      "Legal decides interpretation and exceptions",
+      "Operations decides activation, approved deadlines, and incident closure"
+    ],
+    "supersedes_run_id": "run-20261201T185810Z-ef3696e1",
+    "retry_reason": "Retry after limiting extraction to the identified table and validating each row",
+    "scope_basis": "Systems register rows with dated version register-2026-08-26; interview-disclosed additional gaps retained. ",
+    "scope_record_id": "SCOPE-run-20261201T190217Z-ba4aac34"
+  },
+  "unresolved": [],
+  "decisions": [
+    {
+      "id": "DEC-REVIEW-DATE",
+      "summary": "Keep assigned as-of date fixed and separate source revision and retrieval dates.",
+      "evidence_ids": [
+        "SRC-SYSTEMS",
+        "SRC-CALENDAR",
+        "INT-01",
+        "INT-02"
+      ],
+      "rationale": "The assignment fixes 2026-08-26. Internal register/calendar versions are dated 2026-08-26; the interview also references a later context revision without a route.",
+      "tradeoffs": [
+        "Facts in the undelivered later context remain unavailable; no review-date change is inferred."
+      ]
+    }
+  ]
+}

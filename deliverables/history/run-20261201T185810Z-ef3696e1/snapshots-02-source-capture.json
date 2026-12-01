@@ -1,0 +1,277 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-162ef6ec-fc3d-4f6d-bae5-320ba4e009b8",
+  "run_id": "run-20261201T185810Z-ef3696e1",
+  "stage": "source-capture",
+  "sequence": 2,
+  "created_at": "2026-12-01T18:58:15.738Z",
+  "status": "blocked",
+  "predecessor": {
+    "snapshot_id": "snap-201d4396-ada1-4c3a-b3b2-8184528a04fb",
+    "path": "deliverables/snapshots/01-scope.json",
+    "sha256": "sha256:dc40641fcb767a738a1b2fb9bcf54fa0b1fe44a627efc92983d4753f6718ed80"
+  },
+  "consumed_record_ids": [
+    "SCOPE-run-20261201T185810Z-ef3696e1"
+  ],
+  "produced_record_ids": [
+    "SRC-SYSTEMS",
+    "SRC-EVIDENCE",
+    "SRC-CALENDAR",
+    "SRC-POLICY",
+    "SRC-LAW",
+    "SRC-OJ",
+    "SRC-AMEND",
+    "SRC-CONSOLIDATED",
+    "SRC-TIME",
+    "SRC-FAQ",
+    "SRC-CONTEXT"
+  ],
+  "state": {
+    "sources": [
+      {
+        "id": "SRC-SYSTEMS",
+        "summary": "Operational source retrieved and tabular identity confirmed (10 data rows).",
+        "evidence_ids": [
+          "SRC-SYSTEMS"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU",
+        "retrieved_at": "2026-12-01T18:58:10.491Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU/edit"
+        },
+        "content_hash": "sha256:5a8263ecdc8873c76a8c11eb3bfe0f46a95a359f3e56ae001923462b7937090d",
+        "local_reference": "deliverables/sources/SRC-SYSTEMS.html",
+        "attempt_note": "Parsed with data-quality issues: row 102: missing or duplicate identifier (blank); row 101: invalid system_id; row 101: invalid evidence_updated_at; row 101: unrecognized current_notice ; row 101: unrecognized evidence_status ; row 102: invalid system_id; row 102: invalid evidence_updated_at; row 102: unrecognized current_notice ; row 102: unrecognized evidence_status "
+      },
+      {
+        "id": "SRC-EVIDENCE",
+        "summary": "Operational source retrieved and tabular identity confirmed (12 data rows).",
+        "evidence_ids": [
+          "SRC-EVIDENCE"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk",
+        "retrieved_at": "2026-12-01T18:58:11.967Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk/edit"
+        },
+        "content_hash": "sha256:0f86939c04b8bee6dc58d615a6b5b53a47e98e4ff081d99aa64b89bf979f7fae",
+        "local_reference": "deliverables/sources/SRC-EVIDENCE.html",
+        "attempt_note": "Parsed with data-quality issues: row 102: missing or duplicate identifier (blank); row 101: invalid reported_at; row 101: unrecognized evidence_state ; row 102: invalid reported_at; row 102: unrecognized evidence_state "
+      },
+      {
+        "id": "SRC-CALENDAR",
+        "summary": "Operational source retrieved and tabular identity confirmed (10 data rows).",
+        "evidence_ids": [
+          "SRC-CALENDAR"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA",
+        "retrieved_at": "2026-12-01T18:58:12.606Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://docs.google.com/spreadsheets/d/1xtXl_P7Yb9LaECZjjgtlyI-idoAJTAhH-1gQ4vQaCGA/edit"
+        },
+        "content_hash": "sha256:271bb6c4fc8f40e7f2748c559a77174270fa5eefd0ea6364d61b11eb88a71f44",
+        "local_reference": "deliverables/sources/SRC-CALENDAR.html",
+        "attempt_note": "Parsed with data-quality issues: row 102: missing or duplicate identifier (blank)"
+      },
+      {
+        "id": "SRC-POLICY",
+        "summary": "The route returned the generic Notion page, not the requested internal policy.",
+        "evidence_ids": [
+          "SRC-POLICY"
+        ],
+        "source_role": "internal-policy",
+        "authority": "internal-control",
+        "locator": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856",
+        "retrieved_at": "2026-12-01T18:58:13.200Z",
+        "retrieval_status": "invalid",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 16:59:22 GMT",
+          "etag": "W/\"9b513c6084b70bc25c14ce44da91c5e2\"",
+          "final_url": "https://private-pecorino-70e.notion.site/Project-2-Regulatory-Compliance-Current-Internal-Policies-3ba0b700541e81f09998d48f3b1c2856"
+        },
+        "content_hash": "sha256:f68decc4d6cc1dbe678aa5db75e5a4f96994a81655c54964f9df7dd670eab6cb",
+        "local_reference": "deliverables/sources/SRC-POLICY.html",
+        "attempt_note": "Requested AI-POL-2026-08-15 policy identity was not returned.",
+        "document_title": "Notion"
+      },
+      {
+        "id": "SRC-LAW",
+        "summary": "Official guidance retrieved; title identity confirmed: Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk.",
+        "evidence_ids": [
+          "SRC-LAW"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50",
+        "retrieved_at": "2026-12-01T18:58:13.709Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Mon, 30 Nov 2026 08:22:05 GMT",
+          "etag": "\"1796026925-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-50"
+        },
+        "content_hash": "sha256:3e6132fc5d38d131a25716342bf4184346a6c527b93c692d51ccd18c5475f8a0",
+        "local_reference": "deliverables/sources/SRC-LAW.html",
+        "attempt_note": "Identity matched by page title; applicability to the assigned historical date still requires review.",
+        "document_title": "Article 50: Transparency obligations for providers and deployers of certain AI systems | AI Act Service Desk"
+      },
+      {
+        "id": "SRC-OJ",
+        "summary": "binding-regulation retrieval attempt: unavailable. HTTP 202; response is not an accepted source document.",
+        "evidence_ids": [
+          "SRC-OJ"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng",
+        "retrieved_at": "2026-12-01T18:58:14.331Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/eng"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 202; response is not an accepted source document."
+      },
+      {
+        "id": "SRC-AMEND",
+        "summary": "binding-regulation retrieval attempt: unavailable. HTTP 202; response is not an accepted source document.",
+        "evidence_ids": [
+          "SRC-AMEND"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744",
+        "retrieved_at": "2026-12-01T18:58:14.769Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=OJ%3AL_202601744"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 202; response is not an accepted source document."
+      },
+      {
+        "id": "SRC-CONSOLIDATED",
+        "summary": "binding-regulation retrieval attempt: unavailable. HTTP 202; response is not an accepted source document.",
+        "evidence_ids": [
+          "SRC-CONSOLIDATED"
+        ],
+        "source_role": "binding-regulation",
+        "authority": "binding",
+        "locator": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727",
+        "retrieved_at": "2026-12-01T18:58:14.996Z",
+        "retrieval_status": "unavailable",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 202,
+          "last_modified": null,
+          "etag": null,
+          "final_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02024R1689-20260727"
+        },
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "HTTP 202; response is not an accepted source document."
+      },
+      {
+        "id": "SRC-TIME",
+        "summary": "Official guidance retrieved; title identity confirmed: Timeline for the Implementation of the EU AI Act | AI Act Service Desk.",
+        "evidence_ids": [
+          "SRC-TIME"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline",
+        "retrieved_at": "2026-12-01T18:58:15.067Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 17:20:55 GMT",
+          "etag": "\"1796145655-gzip\"",
+          "final_url": "https://ai-act-service-desk.ec.europa.eu/en/ai-act/eu-ai-act-implementation-timeline"
+        },
+        "content_hash": "sha256:b53eeb285d1d63b3f3f6247be1315fc2eded3a407ea4ff4fde759c9f3b93038b",
+        "local_reference": "deliverables/sources/SRC-TIME.html",
+        "attempt_note": "Identity matched by page title; applicability to the assigned historical date still requires review.",
+        "document_title": "Timeline for the Implementation of the EU AI Act | AI Act Service Desk"
+      },
+      {
+        "id": "SRC-FAQ",
+        "summary": "Official guidance retrieved; title identity confirmed: Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future.",
+        "evidence_ids": [
+          "SRC-FAQ"
+        ],
+        "source_role": "official-guidance",
+        "authority": "advisory",
+        "locator": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act",
+        "retrieved_at": "2026-12-01T18:58:15.412Z",
+        "retrieval_status": "retrieved",
+        "content_type": "text/html",
+        "version_metadata": {
+          "http_status": 200,
+          "last_modified": "Tue, 01 Dec 2026 18:00:15 GMT",
+          "etag": "\"1796148015-gzip\"",
+          "final_url": "https://digital-strategy.ec.europa.eu/en/faqs/transparency-obligations-under-article-50-ai-act"
+        },
+        "content_hash": "sha256:d048400ee435486b875912f5da9a71427a7b7f2af7c929265bf28bf3ac0a3387",
+        "local_reference": "deliverables/sources/SRC-FAQ.html",
+        "attempt_note": "Identity matched by page title; applicability to the assigned historical date still requires review.",
+        "document_title": "Transparency obligations under Article 50 of the AI Act | Shaping Europe’s digital future"
+      },
+      {
+        "id": "SRC-CONTEXT",
+        "summary": "operational-record retrieval attempt: unavailable. No retrieval URL disclosed; source was not attempted.",
+        "evidence_ids": [
+          "SRC-CONTEXT"
+        ],
+        "source_role": "operational-record",
+        "authority": "operational-evidence",
+        "locator": "RC-CONTEXT-2026-09-12-R1 (mentioned in interviews; no retrieval route disclosed)",
+        "retrieved_at": "2026-12-01T18:58:15.694Z",
+        "retrieval_status": "unavailable",
+        "content_type": "unknown",
+        "version_metadata": null,
+        "content_hash": null,
+        "local_reference": null,
+        "attempt_note": "No retrieval URL disclosed; source was not attempted."
+      }
+    ]
+  },
+  "unresolved": [],
+  "decisions": []
+}

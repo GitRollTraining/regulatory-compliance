@@ -1,0 +1,98 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Quillhaven Academy//Regulatory Impact Draft//EN
+BEGIN:VEVENT
+UID:act-001@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260904
+SUMMARY:Add and verify first-interaction AI notice\; due 2026-09-04\; sta
+ tus=planned.
+DESCRIPTION:Action ID ACT-001\; System ID AI-004\; responsible role Learn
+ ing Experience\; source SRC-CALENDAR\; source version calendar-2026-08-2
+ 6\; original status planned\; approval status pending\; existing local a
+ ction retained as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-002@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260903
+SUMMARY:Resolve disclosure evidence conflict\; due 2026-09-03\; status=op
+ en.
+DESCRIPTION:Action ID ACT-002\; System ID AI-007\; responsible role Marke
+ ting\; source SRC-CALENDAR\; source version calendar-2026-08-26\; origin
+ al status open\; approval status pending\; existing local action retaine
+ d as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-003@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260908
+SUMMARY:Confirm recipient disclosure practice\; due 2026-09-08\; status=o
+ pen.
+DESCRIPTION:Action ID ACT-003\; System ID AI-002\; responsible role Admis
+ sions\; source SRC-CALENDAR\; source version calendar-2026-08-26\; origi
+ nal status open\; approval status pending\; existing local action retain
+ ed as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-004@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260910
+SUMMARY:Verify machine-readable provenance after publishing\; due 2026-09
+ -10\; status=open.
+DESCRIPTION:Action ID ACT-004\; System ID AI-003\; responsible role Commu
+ nications\; source SRC-CALENDAR\; source version calendar-2026-08-26\; o
+ riginal status open\; approval status pending\; existing local action re
+ tained as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-005@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260912
+SUMMARY:Refresh provider-role and release evidence\; due 2026-09-12\; sta
+ tus=open.
+DESCRIPTION:Action ID ACT-005\; System ID AI-005\; responsible role Asses
+ sment Operations\; source SRC-CALENDAR\; source version calendar-2026-08
+ -26\; original status open\; approval status pending\; existing local ac
+ tion retained as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-006@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260909
+SUMMARY:Complete provenance test\; due 2026-09-09\; status=open.
+DESCRIPTION:Action ID ACT-006\; System ID AI-008\; responsible role Commu
+ nications\; source SRC-CALENDAR\; source version calendar-2026-08-26\; o
+ riginal status open\; approval status pending\; existing local action re
+ tained as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-007@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20260915
+SUMMARY:Review exception request\; due 2026-09-15\; status=blocked.
+DESCRIPTION:Action ID ACT-007\; System ID AI-008\; responsible role Legal
+ \; source SRC-CALENDAR\; source version calendar-2026-08-26\; original s
+ tatus blocked\; approval status pending\; existing local action retained
+  as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+BEGIN:VEVENT
+UID:act-008@quillhaven.example
+DTSTAMP:20261201T191010Z
+DTSTART;VALUE=DATE:20261002
+SUMMARY:Quarterly AI register evidence review\; due 2026-10-02\; status=s
+ cheduled.
+DESCRIPTION:Action ID ACT-008\; System ID ALL\; responsible role Operatio
+ ns\; source SRC-CALENDAR\; source version calendar-2026-08-26\; original
+  status scheduled\; approval status pending\; existing local action reta
+ ined as a tentative proposal.
+STATUS:TENTATIVE
+END:VEVENT
+END:VCALENDAR

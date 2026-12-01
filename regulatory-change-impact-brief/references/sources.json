@@ -1,6 +1,20 @@
 {
   "as_of": "2026-08-26",
+  "rule_ref": "EU AI Act Article 50 — exact paragraph applicability pending Legal review",
   "recipients": ["Legal", "Operations"],
+  "internal_policy_version": "AI-POL-2026-08-15",
+  "interview_exports": [
+    {"id":"INT-01","path":"interviews/interview 01 - B.md","exported_at":"2026-11-29T19:54:38","participant":"O’Dellshae"},
+    {"id":"INT-02","path":"interviews/interview 02 - B.md","exported_at":"2026-11-29T20:07:10","participant":"O’Dellshae"}
+  ],
+  "interview_disclosed_conflicts": [
+    {"system_id":"AI-003","summary":"Published-copy metadata conflict REC-003 remains unresolved.","evidence_ids":["INT-01"]},
+    {"system_id":"AI-007","summary":"Owner-reported banner is absent from the current capture.","evidence_ids":["INT-01","INT-02"]}
+  ],
+  "interview_disclosed_gaps": [
+    {"id":"GAP-INT-AI005","system_id":"AI-005","summary":"Current release and development records are missing, biometric use is not established, and acquisition arrangement is unknown.","evidence_ids":["INT-01","INT-02"],"owner":"Assessment Operations and AI-005 system owner","resolution_need":"Provide current release/development evidence and acquisition/provider facts; establish biometric use."},
+    {"id":"GAP-INT-AI008","system_id":"AI-008","summary":"Machine-readable provenance testing and approval are unresolved.","evidence_ids":["INT-02"],"owner":"Communications and Legal","resolution_need":"Complete provenance test and record authorized exception decision and expiry if applicable."}
+  ],
   "sources": [
     {"id":"SRC-SYSTEMS","role":"operational-record","locator":"https://docs.google.com/spreadsheets/d/10ky745H_1h9XbGCXPJsiRp5yfdeU08TZtmrsCMinGgU","content_type":"application/vnd.google-apps.spreadsheet"},
     {"id":"SRC-EVIDENCE","role":"operational-record","locator":"https://docs.google.com/spreadsheets/d/19BYZ68OSbsa1i9OfF6MzthrdC6q6mt6IWk6ucI8u7Rk","content_type":"application/vnd.google-apps.spreadsheet"},

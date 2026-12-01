@@ -1,0 +1,52 @@
+{
+  "schema_version": "regulatory-compliance-stage-snapshot/2",
+  "snapshot_id": "snap-b9370bc2-b574-4dc3-8ccf-1bbecbb8de56",
+  "run_id": "run-20261201T184451Z-3051834a",
+  "stage": "scope",
+  "sequence": 1,
+  "created_at": "2026-12-01T18:44:55.769Z",
+  "status": "complete",
+  "predecessor": null,
+  "consumed_record_ids": [],
+  "produced_record_ids": [
+    "SCOPE-run-20261201T184451Z-3051834a"
+  ],
+  "state": {
+    "as_of": "2026-08-26T00:00:00Z",
+    "review_type": "EU AI Act Article 50 change-impact review",
+    "systems_in_scope": [
+      "AI-003",
+      "AI-005",
+      "AI-007",
+      "AI-008"
+    ],
+    "audiences": [
+      "Legal",
+      "Operations"
+    ],
+    "approval_gates": [
+      "System owners verify facts",
+      "Legal decides interpretation and exceptions",
+      "Operations decides activation, approved deadlines, and incident closure"
+    ],
+    "supersedes_run_id": "run-20261201T183751Z-b0dcd826",
+    "retry_reason": "Regenerate final package after documenting runtime CA setup and review request metadata",
+    "scope_basis": "Interview-disclosed unresolved issues; not a complete system inventory.",
+    "scope_record_id": "SCOPE-run-20261201T184451Z-3051834a"
+  },
+  "unresolved": [],
+  "decisions": [
+    {
+      "id": "DEC-REVIEW-DATE",
+      "summary": "Keep assigned as-of date fixed and separate later evidence timing.",
+      "evidence_ids": [
+        "INT-01",
+        "INT-02"
+      ],
+      "rationale": "The assignment fixes 2026-08-26; later source revisions do not silently move the review date.",
+      "tradeoffs": [
+        "Later evidence may not establish historical state."
+      ]
+    }
+  ]
+}
